@@ -1,8 +1,18 @@
 {
-  "last_updated": "2026-11-28T17:53:14.093832+00:00",
+  "last_updated": "2026-11-29T18:24:33.209217+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
+      {
+        "title": "Ferris Bueller's Day Off",
+        "year": 1986,
+        "rating": 4.5,
+        "watched_date": "2026-11-27",
+        "is_rewatch": false,
+        "review": "<p>\ud83e\uddcd\ud83c\udffb\u200d\u2642\ufe0f\ud83d\uddbc\ufe0f\ud83d\udc41\ufe0f\ud83d\udd0e\ud83e\udee5</p><p>(Cameron having \u201ca profound experience of art\u201d before Seurat\u2019s <i>A Sunday on La Grande Jatte)</i></p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/4/7/2/1/9/47219-ferris-bueller-s-day-off-0-600-0-900-crop.jpg?v=5c27745153",
+        "link": "https://letterboxd.com/ncteisen/film/ferris-buellers-day-off/"
+      },
       {
         "title": "Trading Places",
         "year": 1983,
@@ -4156,6 +4166,16 @@
     ],
     "recent_reviews": [
       {
+        "title": "Ferris Bueller's Day Off",
+        "year": 1986,
+        "rating": 4.5,
+        "watched_date": "2026-11-27",
+        "is_rewatch": false,
+        "review": "<p>\ud83e\uddcd\ud83c\udffb\u200d\u2642\ufe0f\ud83d\uddbc\ufe0f\ud83d\udc41\ufe0f\ud83d\udd0e\ud83e\udee5</p><p>(Cameron having \u201ca profound experience of art\u201d before Seurat\u2019s <i>A Sunday on La Grande Jatte)</i></p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/4/7/2/1/9/47219-ferris-bueller-s-day-off-0-600-0-900-crop.jpg?v=5c27745153",
+        "link": "https://letterboxd.com/ncteisen/film/ferris-buellers-day-off/"
+      },
+      {
         "title": "Trading Places",
         "year": 1983,
         "rating": 3.0,
@@ -4224,21 +4244,11 @@
         "review": "<p>The epitome of generic demythologization</p>",
         "image_url": "https://a.ltrbxd.com/resized/sm/upload/dr/hr/pz/ez/ehLb2SQ3djlA1FrQKbP2WO3VH09-0-600-0-900-crop.jpg?v=6489920a92",
         "link": "https://letterboxd.com/ncteisen/film/no-country-for-old-men/"
-      },
-      {
-        "title": "Wild Horse Nine",
-        "year": 2026,
-        "rating": 4.0,
-        "watched_date": "2026-11-11",
-        "is_rewatch": false,
-        "review": "<p>Men only want three thing:<br/>- a best pal<br/>- their own podcast<br/>- to destabilize the occasional foreign government</p>",
-        "image_url": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c",
-        "link": "https://letterboxd.com/ncteisen/film/wild-horse-nine/"
       }
     ],
     "stats": {
-      "total_films": 415,
-      "films_this_year": 79
+      "total_films": 416,
+      "films_this_year": 80
     }
   },
   "goodreads": {
@@ -7922,11 +7932,11 @@
           "elevation_gain": 540197.0
         },
         "recent": {
-          "count": 19,
-          "distance": 115.51,
-          "moving_time": 63800,
-          "elapsed_time": 72381,
-          "elevation_gain": 7251.0
+          "count": 17,
+          "distance": 102.0,
+          "moving_time": 56303,
+          "elapsed_time": 63998,
+          "elevation_gain": 6165.0
         }
       },
       "biking": {
