@@ -1,8 +1,28 @@
 {
-  "last_updated": "2026-11-30T23:00:35.697031+00:00",
+  "last_updated": "2026-12-02T07:24:23.338208+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
+      {
+        "title": "Julie & Julia",
+        "year": 2009,
+        "rating": 3.0,
+        "watched_date": "2026-11-30",
+        "is_rewatch": false,
+        "review": "<p>Chris Messina is victimized by his wife cooking him dinner every night and eats like a fucking pig</p>",
+        "image_url": "https://a.ltrbxd.com/resized/sm/upload/ca/ge/3i/f3/4BFGuCcdV7y8mFYzBhgj00d3b1z-0-600-0-900-crop.jpg?v=49759c0e8a",
+        "link": "https://letterboxd.com/ncteisen/film/julie-julia/"
+      },
+      {
+        "title": "undertone",
+        "year": 2025,
+        "rating": 2.5,
+        "watched_date": "2026-11-30",
+        "is_rewatch": false,
+        "review": "<p>Spoopy</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/7/4/0/8/1357408-undertone-2025-1-0-600-0-900-crop.jpg?v=fc416b1596",
+        "link": "https://letterboxd.com/ncteisen/film/undertone-2025/"
+      },
       {
         "title": "Ferris Bueller's Day Off",
         "year": 1986,
@@ -4166,6 +4186,26 @@
     ],
     "recent_reviews": [
       {
+        "title": "Julie & Julia",
+        "year": 2009,
+        "rating": 3.0,
+        "watched_date": "2026-11-30",
+        "is_rewatch": false,
+        "review": "<p>Chris Messina is victimized by his wife cooking him dinner every night and eats like a fucking pig</p>",
+        "image_url": "https://a.ltrbxd.com/resized/sm/upload/ca/ge/3i/f3/4BFGuCcdV7y8mFYzBhgj00d3b1z-0-600-0-900-crop.jpg?v=49759c0e8a",
+        "link": "https://letterboxd.com/ncteisen/film/julie-julia/"
+      },
+      {
+        "title": "undertone",
+        "year": 2025,
+        "rating": 2.5,
+        "watched_date": "2026-11-30",
+        "is_rewatch": false,
+        "review": "<p>Spoopy</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/7/4/0/8/1357408-undertone-2025-1-0-600-0-900-crop.jpg?v=fc416b1596",
+        "link": "https://letterboxd.com/ncteisen/film/undertone-2025/"
+      },
+      {
         "title": "Ferris Bueller's Day Off",
         "year": 1986,
         "rating": 4.5,
@@ -4224,31 +4264,11 @@
         "review": "<p>It didn\u2019t commit to going full-farce until the third act. I liked the moment when it did commit but by that point it was too late to salvage the movie.</p>",
         "image_url": "https://a.ltrbxd.com/resized/film-poster/1/0/8/3/3/3/1/1083331-bad-apples-2025-0-600-0-900-crop.jpg?v=046d341280",
         "link": "https://letterboxd.com/ncteisen/film/bad-apples-2025/"
-      },
-      {
-        "title": "Dune",
-        "year": 2021,
-        "rating": 4.5,
-        "watched_date": "2026-11-15",
-        "is_rewatch": true,
-        "review": "<p>I try not to be a format dork, but I didn\u2019t have a chance to see this in IMAX when it came out, and I gotta say: what an incredible spectacle.</p><p>It felt like every other scene was showcasing some combo of brilliant costumes, beautiful shots, amazing visual effects and using every inch of the screen to do so.</p>",
-        "image_url": "https://a.ltrbxd.com/resized/sm/upload/nx/8b/vs/gc/cDbNAY0KM84cxXhmj8f0dLWza3t-0-600-0-900-crop.jpg?v=49eed12751",
-        "link": "https://letterboxd.com/ncteisen/film/dune-2021/2/"
-      },
-      {
-        "title": "No Country for Old Men",
-        "year": 2007,
-        "rating": 4.5,
-        "watched_date": "2026-11-14",
-        "is_rewatch": true,
-        "review": "<p>The epitome of generic demythologization</p>",
-        "image_url": "https://a.ltrbxd.com/resized/sm/upload/dr/hr/pz/ez/ehLb2SQ3djlA1FrQKbP2WO3VH09-0-600-0-900-crop.jpg?v=6489920a92",
-        "link": "https://letterboxd.com/ncteisen/film/no-country-for-old-men/"
       }
     ],
     "stats": {
-      "total_films": 416,
-      "films_this_year": 80
+      "total_films": 418,
+      "films_this_year": 82
     }
   },
   "goodreads": {
@@ -5959,6 +5979,21 @@
   "strava": {
     "all_activities": [
       {
+        "id": 21190126303,
+        "name": "Morning Run",
+        "type": "Run",
+        "distance": 4.3,
+        "moving_time": 2298,
+        "elapsed_time": 2379,
+        "elevation_gain": 217.0,
+        "average_pace": 8.91,
+        "start_date": "2026-12-01T14:37:39Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "kqpeF|khjVCPAz@?JHVEd@Fz@Ln@@pAZx@BVHLBJ?JKVC^?`AFv@BdBNpCE\\Av@BXHTFd@DbAFZAnAEZ?RQt@?VDp@@n@?PK`@@H@JHZN^`@p@Xv@@|@\\tCHbADVAlBGr@RZ@`@RbAIbCTtADJJd@TtENv@?b@KpABr@Jx@Tn@XjA?j@CTER_@|@CXJ`BJb@E`ADX\\jALv@NbAJpA?xAI~@ELEB[@i@M_@UyAaBKWSQS[MCWQOEKASJOTa@VGL[V]`@Up@K^Gd@?t@Bf@d@bE@RPt@VlCL|@DdAJtANv@FPPRh@^h@T^\\JPTv@d@|@BJAb@Kp@Qr@SjAALBBHMJ]RcBLe@FILGn@KT?NCXFRCj@DNEDK@YNm@F{@HIZIDGFQH{AC{@BYLMd@ITOl@@LELKj@w@n@uADS@UIk@Qk@WUW_@KeAIa@Uq@@MJ}@ZuAVo@FY?[Ig@Si@AKJ}@j@cBDOAWCKMKQy@Yw@WSSUe@?]FGICOKsBI}@Ag@MoACoAIcAI}@Mi@AiBKsACo@Io@SmCEcAGw@Ic@IaCU{CAiAQyAY_E@SQcAAo@IYEi@Aq@OqBE{AMkAIsAGuCKq@EaAUsCAYGe@Ey@E[MaCM{@@MEqAKo@QgDW{C"
+        }
+      },
+      {
         "id": 21177985461,
         "name": "Morning Run",
         "type": "Run",
@@ -7442,21 +7477,6 @@
         "map": {
           "summary_polyline": "mc|eFheqjVJzB|@~Az@fAfA^j@`@_CPw@GUZiAGq@l@GTr@EOFa@x@w@f@a@|@y@^o@dCnAk@iA`BtCiAg@t@yB|BqChEWTiGf@{Az@s@i@g@qAUG}@bAKb@GpAUl@o@\\y@jAaAJg@Zo@nA{Ah@^PjBHIl@?\\f@z@NzAKx@Bl@Fb@Xl@rA\\zDu@jAz@rA@bAVl@\\b@x@NjAKpAJ`@|BtCr@JzA_@NjAs@fDM|Ac@bC{@zCCz@TdARTlBCv@Ln@hArB~ANn@a@v@aAdA]n@gCfBmA|BE^Np@b@f@VJjBe@n@?h@\\~@jATv@FbAIpDDh@|@dDf@r@RIt@qArAcA|BmCbAuBNEFL?dEIpBJfD_@z@RlAQpBgCpQcAvEcAvGR|EWjGw@f@k@`AiAuAoBO_@tAsAxBm@dCy@rBe@bCcA^gAAoAe@aA_A}@i@eDoAcCqAmH}Bq@e@[g@Ow@EiAUm@eAi@qDi@wBeBe@q@S{@AaD{@qEkBoDw@sCQuAyA}Ek@sAq@}@_@LWlBwBhDw@l@qA@w@[WYEaB}@cBw@aCc@]g@GiBR]CKOCWj@k@Ck@USgBQWOO]IcBQq@IiABu@KMu@n@u@b@mCx@{C`@i@I_@Yc@s@g@aB[Ya@IoArAcApBo@Lg@QS[YyCQo@a@a@uAk@_@DWTs@tB[f@c@T[IpBcJBkBJk@tAoBNaAE_A~@i@RmA~@uBBe@QyAFw@P_@t@o@Nk@A[e@uABeCPm@VSh@Gl@L^CjAcBzAMVUVm@`@YNALXLC`A}@n@Y^q@Jo@aAeBCSn@w@l@kA|Ag@|@k@t@Mb@_Bd@w@pAUh@q@p@SdAw@bAIfAe@d@eAE[_@s@Gq@n@aBXcB|AwBr@uAN{@zBKtAVvA@zAr@pEdAdA?nBx@dE^nD`DTOj@Ih@Yd@aAVU|AUn@mAx@q@XyB^o@f@a@TJj@tAl@b@xA_AjFc@h@QnAqBhE}Ef@{@{CrAjAiBoAt@n@aC|@m@n@qAf@]P_@`@]s@Np@}@pA@HQ~BdAbDXx@Uz@wAaA|AWNi@D_CSwCmAdA@bCOoBu@c@w@c@Su@{AAwA"
         }
-      },
-      {
-        "id": 18972438451,
-        "name": "\ud83d\udc36\ud83d\udc36\ud83d\udc36\ud83d\udc36",
-        "type": "Run",
-        "distance": 6.42,
-        "moving_time": 3818,
-        "elapsed_time": 4334,
-        "elevation_gain": 876.0,
-        "average_pace": 9.91,
-        "start_date": "2026-06-18T13:41:13Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "}kpeFlfhjVDd@E\\?VJh@?b@Px@Eh@?^H~@ApAD\\@f@DRJtAJhBLt@HtAFb@?f@F~@Hd@F|ADPFrEThBFXBr@NzA@JEV@ZPjB?XJz@JbBDVFzADx@DTDb@@j@Db@J^Aj@LnA?ZFVAf@R~A@`@NjAB|@FTAtADf@HxBJj@Bp@RjA@~@NzCHd@?f@Rb@HFR?nASpCSl@Ol@Eb@OZ?b@O~@KfAM`@A~@Mb@?ZULCxAUx@U~@?VChAQJEz@OPFd@A`AYtBMp@QV?TEf@WhBMpAWf@JFAGNBZDJBt@XxA@NLX?\\DVCH?TXd@n@f@A@^ZIRJJAb@TV@LFFH@C_@KSCS[g@AEDGAKMMGS@KDCHFFNLHDHD^^PbA|@ATEDMf@h@bAD`@JVCPAn@HlA?PCDA@{Aw@OUGABNO?GTCBYGGDMRS`ASd@Kb@ARJd@L`@FLTRBJe@n@Ab@@t@FHARH\\TDVAVMf@LZPDJF\\RTJ@TEZQj@IHKPEVQh@G\\BXPNTH\\?PNb@p@x@VJL@n@IJKBMNENSRMJSZSv@KRKLOVKXGZANGR?\\]@MMK[Mg@GaAm@[_@a@YYg@Gm@AGDGFBHVVXHBTCSMQ_@Km@@UIo@FU?WN]TyBK[UKOWEc@D_AM{@IqAIk@GIQMAKBKNQL]`AMXW?QDOAQIYc@q@UsAF]PSPGf@BJIFSUkCAeAIyAJm@^mAXg@l@Wf@E\\a@DW?_@BYNc@Ce@DEb@KDKEQ]SG]@GlB]fA[|Aw@RSNc@@SCQi@sAOUEY_@LY`@g@hC@NFJN@b@UpAa@H@BH?LINgAn@cAb@oB`@a@BOEIGIS?e@H[|@_BJ]@]ASUyAIkASgAGMIEW@ONCPV|AFj@IZQXa@b@_@NSTqBbAe@l@Yp@e@j@UTo@^SR[Pk@NqAP_AIQaBOo@M[c@m@c@a@]Q}@Sq@UiBy@IMEUMIS@{@XYXmAl@sANU?i@HeAS_@ScAY_BgAcA{@{@a@iCXQHwANq@Nc@BIDaAF[NwAH]Li@Be@NoBF_@JsBJ[FGHa@Vo@D]Nk@Cw@FWJ{@LKAGIOe@OsAMk@IsADc@G_@I]K_AIwA?c@OiA?UU{COgCGa@MqCa@sF_@}GUiCM_C[{EKaC"
-        }
       }
     ],
     "longest_run": {
@@ -7550,6 +7570,21 @@
       }
     },
     "recent_runs": [
+      {
+        "id": 21190126303,
+        "name": "Morning Run",
+        "type": "Run",
+        "distance": 4.3,
+        "moving_time": 2298,
+        "elapsed_time": 2379,
+        "elevation_gain": 217.0,
+        "average_pace": 8.91,
+        "start_date": "2026-12-01T14:37:39Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "kqpeF|khjVCPAz@?JHVEd@Fz@Ln@@pAZx@BVHLBJ?JKVC^?`AFv@BdBNpCE\\Av@BXHTFd@DbAFZAnAEZ?RQt@?VDp@@n@?PK`@@H@JHZN^`@p@Xv@@|@\\tCHbADVAlBGr@RZ@`@RbAIbCTtADJJd@TtENv@?b@KpABr@Jx@Tn@XjA?j@CTER_@|@CXJ`BJb@E`ADX\\jALv@NbAJpA?xAI~@ELEB[@i@M_@UyAaBKWSQS[MCWQOEKASJOTa@VGL[V]`@Up@K^Gd@?t@Bf@d@bE@RPt@VlCL|@DdAJtANv@FPPRh@^h@T^\\JPTv@d@|@BJAb@Kp@Qr@SjAALBBHMJ]RcBLe@FILGn@KT?NCXFRCj@DNEDK@YNm@F{@HIZIDGFQH{AC{@BYLMd@ITOl@@LELKj@w@n@uADS@UIk@Qk@WUW_@KeAIa@Uq@@MJ}@ZuAVo@FY?[Ig@Si@AKJ}@j@cBDOAWCKMKQy@Yw@WSSUe@?]FGICOKsBI}@Ag@MoACoAIcAI}@Mi@AiBKsACo@Io@SmCEcAGw@Ic@IaCU{CAiAQyAY_E@SQcAAo@IYEi@Aq@OqBE{AMkAIsAGuCKq@EaAUsCAYGe@Ey@E[MaCM{@@MEqAKo@QgDW{C"
+        }
+      },
       {
         "id": 21177985461,
         "name": "Morning Run",
@@ -7653,21 +7688,6 @@
         "commute": false,
         "map": {
           "summary_polyline": "izpaGzw}pLQ][O[SQESOG?SMCGCGAUHa@Dg@Te@F]Pk@h@g@LYLs@HGLEFEFQ^Wb@k@?cABETIHK@OAOBCDATUHSNo@B}@PGLIj@k@HUXMTSd@m@Ru@fAyAZ[b@u@f@e@R]p@o@lAk@d@QTQl@OXURE`A_@XUPAFBb@K?@RNFN`@jC`@hBLv@L\\Nr@TpAn@~BD\\L\\^nBNXZhARz@Hn@b@bB`@bCHfALlAD`AT|AxBnJr@jCHl@V`AJnALv@NzBNpG?nAB^?|BCr@@`@C\\AbBFh@Ez@[bCK|@OfDkAjBeAdAQLY^aCpF_@h@YTaApASd@q@dA_@f@i@h@sA`AGHe@VeA\\q@NcCZWHiFf@Q?q@Hi@@m@HaA@a@BWBKHY?i@Jo@?w@DkA?a@F]?kBB}@EiBAy@M}GUcA@m@DWHeANg@P{@P}Bv@e@Tm@ZYPm@j@OTANJf@LV^^H?`@p@p@t@vAjAFEJSX_@|AwAh@Wx@SfBGn@E|AA\\Ct@@d@?j@B|@E\\DjA@`BGfBMhBKhBUb@E|@MNIlBGfBMzA?Z@x@LbGjBpA\\\\Dt@PdCP`A@`@Cx@OtAa@^Ol@_@d@c@t@_AVc@Vm@Vc@d@oAVk@v@oA`@gAlAeC|@_C^yAXiBH}@D_B?uAC_@Iq@K]Ee@GQ@i@@GDIDATDHCFSFy@E}BFw@R{@Hs@Be@A}BV{AVqEJgELeCAs@FgCA]NqBDmAAm@Fu@BeBVcHDmCDu@?u@JkCAk@LiCLcGHwCCg@WkAOeAa@gABm@CUo@aBg@oBUsASyB[}EE_AOw@EAQHUF?F@BD@f@UD?@DCFgBr@[JMHoCdAi@V{Bv@qAh@g@N{Ap@s@RkAh@oAb@eBr@_@@s@VSDMJeAd@a@NMJ[JIHUFIHa@NMHm@VW^]PQTy@t@OTWTSXMLKNIVQTw@xA"
-        }
-      },
-      {
-        "id": 21065292643,
-        "name": "Monumental Run",
-        "type": "Run",
-        "distance": 4.87,
-        "moving_time": 2508,
-        "elapsed_time": 2725,
-        "elevation_gain": 108.0,
-        "average_pace": 8.59,
-        "start_date": "2026-11-20T12:45:07Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "gjllFlcauMAPFLE\\BN@BZFd@T`@@bBCHAFGZAl@F^CZBlB?^Bn@BVCvA@v@Et@LHNOl@G`@?\\D`BBHJLv@Td@F\\?l@Bj@Ip@@bBETBx@SL?b@JPHf@Bl@AzBB`ACNB\\Pz@FHPDbFEjD@fFFvD@fOLrSCdCFvIClA@tBAdACROFaAF?LD`AF\\d@dCXj@D`@CTg@rAGXInABt@Hf@Vn@`@`@^LQAc@[I?GFQf@Ix@@t@D^\\lADZFvCArDDvD?xBCROZIXCh@Fh@Zx@Bh@@bKDtA?zBHbFCrAB^@fCCfA?vCBnABHFDf@Ax@DJARID[CgCAwFKoB@q@AuFBsBCoI@sAC_A@GFG^EPWNg@B_@Ce@YaACa@By@I}C?qECmEBKj@y@LWRk@P_AFk@BwAGgA[wAWk@Yg@c@g@GW@k@b@eBZgB@WKmB@}CGeCEKGG_AMGUGaA?qDCgA@iBGuHBy@IyD?_CCwAEwE?uLG{L@wACeA@gHEyACUIMICcAMoABiCGk@@YF]C{B@[Eu@CIEW@[SmBSG?ED]j@ETAp@GPC@_@?QASIYCYAQ@SRYd@YHm@?i@GYDSCcAFg@AIE[Fc@?i@BoAGWB_@FSCy@BeAEk@BMC"
         }
       }
     ],
@@ -7918,25 +7938,25 @@
     "stats": {
       "running": {
         "ytd": {
-          "count": 192,
-          "distance": 1098.53,
-          "moving_time": 663605,
-          "elapsed_time": 750027,
-          "elevation_gain": 106249.0
+          "count": 193,
+          "distance": 1102.83,
+          "moving_time": 665903,
+          "elapsed_time": 752406,
+          "elevation_gain": 106466.0
         },
         "all_time": {
-          "count": 1326,
-          "distance": 6972.06,
-          "moving_time": 3849473,
-          "elapsed_time": 4346797,
-          "elevation_gain": 540899.0
+          "count": 1327,
+          "distance": 6976.35,
+          "moving_time": 3851771,
+          "elapsed_time": 4349176,
+          "elevation_gain": 541116.0
         },
         "recent": {
-          "count": 20,
-          "distance": 119.29,
-          "moving_time": 65706,
-          "elapsed_time": 74360,
-          "elevation_gain": 6867.0
+          "count": 19,
+          "distance": 113.22,
+          "moving_time": 62624,
+          "elapsed_time": 70749,
+          "elevation_gain": 6654.0
         }
       },
       "biking": {
