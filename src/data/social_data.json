@@ -1,8 +1,18 @@
 {
-  "last_updated": "2026-12-04T18:33:17.066738+00:00",
+  "last_updated": "2026-12-05T18:31:55.812190+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
+      {
+        "title": "The End of Oak Street",
+        "year": 2026,
+        "rating": 3.0,
+        "watched_date": "2026-12-04",
+        "is_rewatch": false,
+        "review": "<p>Some fun, some plot holes, some cringe</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/9/9/2/9/6/2/992962-the-end-of-oak-street-0-600-0-900-crop.jpg?v=b06dbfb4c9",
+        "link": "https://letterboxd.com/ncteisen/film/the-end-of-oak-street/"
+      },
       {
         "title": "The Mysterious Gaze of the Flamingo",
         "year": 2025,
@@ -4206,6 +4216,16 @@
     ],
     "recent_reviews": [
       {
+        "title": "The End of Oak Street",
+        "year": 2026,
+        "rating": 3.0,
+        "watched_date": "2026-12-04",
+        "is_rewatch": false,
+        "review": "<p>Some fun, some plot holes, some cringe</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/9/9/2/9/6/2/992962-the-end-of-oak-street-0-600-0-900-crop.jpg?v=b06dbfb4c9",
+        "link": "https://letterboxd.com/ncteisen/film/the-end-of-oak-street/"
+      },
+      {
         "title": "The Mysterious Gaze of the Flamingo",
         "year": 2025,
         "rating": 3.5,
@@ -4274,21 +4294,11 @@
         "review": "<p>Solid, cute B-tier crime thriller.</p><p>Echos of Baby Driver and The Sound of Metal.</p>",
         "image_url": "https://a.ltrbxd.com/resized/film-poster/1/2/3/4/8/7/8/1234878-tuner-0-600-0-900-crop.jpg?v=075156069b",
         "link": "https://letterboxd.com/ncteisen/film/tuner/"
-      },
-      {
-        "title": "Arrival",
-        "year": 2016,
-        "rating": 5.0,
-        "watched_date": "2026-11-17",
-        "is_rewatch": true,
-        "review": "<p>Seeing this for the first time was a peak ~<i>cinematic experience</i>~ and I have been chasing after that high for the past ten years.</p><p>And yes, for those tracking, the fact that Sarah only rated this 4 stars is going to be a rough spot in the marriage.</p>",
-        "image_url": "https://a.ltrbxd.com/resized/sm/upload/3u/dy/qd/qd/4Iu5f2nv7huqvuYkmZvSPOtbFjs-0-600-0-900-crop.jpg?v=0fc28fdf2c",
-        "link": "https://letterboxd.com/ncteisen/film/arrival-2016/1/"
       }
     ],
     "stats": {
-      "total_films": 420,
-      "films_this_year": 84
+      "total_films": 421,
+      "films_this_year": 85
     }
   },
   "goodreads": {
@@ -7972,11 +7982,11 @@
           "elevation_gain": 541519.0
         },
         "recent": {
-          "count": 21,
-          "distance": 122.16,
-          "moving_time": 67263,
-          "elapsed_time": 76090,
-          "elevation_gain": 7057.0
+          "count": 20,
+          "distance": 112.42,
+          "moving_time": 61591,
+          "elapsed_time": 69098,
+          "elevation_gain": 6129.0
         }
       },
       "biking": {
