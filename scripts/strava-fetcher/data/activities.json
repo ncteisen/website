@@ -1,5 +1,23 @@
 [
   {
+    "id": 21253790545,
+    "name": "Morning Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-06T17:35:11Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "wqpeF`lhjV?dBEr@B\\R|@Bf@Lj@Fh@HRCNN`@@ZATBVEJAZF|@A`AJhB?f@Aj@GVIJALPnAJZ@\\Cl@LhBAp@M^I`@B^FRDb@Aj@Ip@`@lAV^N^ZtB@fALf@B~AHXER?hCNd@@XL`@Cf@Hv@BvAl@dDIn@D^@p@PnAC`@K\\HxBNj@Bd@NXFXLR@NGrAKPUt@?ZHbAOTANHf@Tn@T^Pn@Lt@P\\LdALnBGlAOf@SJCEN]Gg@MKULKCG[W_@Qa@UOG]MUwAWYBME[Y[GSNKNQh@g@Zu@RMVEh@MZUTCh@e@`AAh@L~@Fr@\\Pl@h@t@hECHG@_@E}@s@g@CKH\\PNV?d@KV?PVZXp@RVVJHT?ZQ\\CL@d@FZJT@XINWLCf@@N\\p@DR@JK`@F^N^Jz@ALMj@A|@@d@ElAJjDV`At@dBVZNl@FpA@v@FdCLhACz@Uv@QL[f@Ij@ELJrAFZn@z@l@~@H`@^n@@f@FZE\\QVg@ZUFIRMFALBXz@dAT`@F^?`@UjBD|@Ij@Lr@Cf@Dx@MlCR~@?VEP?VDV@b@ERDXGb@@NP`@@XGt@KV?`@DV@p@j@l@CXDVEVN^BTVb@VRLRp@LZMLk@FA^JNLp@lBv@f@XIn@]`A[zAw@NC^A`@Hh@NJJVJp@Ld@RR@TC^YzBwBV[d@{@`@M`@a@ZPLBBaCMeBa@qBMiAo@mEm@eCEg@YuAIMKBK`@OPMh@?THz@AxAKf@Bz@MjCIl@?d@LpCGZa@h@wATg@Ew@[{@Ee@HOLa@L]FwBJWFo@EYM_@q@YeAM_A?MMkA@MFEp@Jf@BRILMRo@LqAZoAFQx@qA\\FNHFVDh@KdBOxBVrAh@|@LHj@Jj@Gb@SPK^c@h@eAf@oBLw@FaAEWB_BK_AcAkAMGk@EgADYDSJSBKLWn@C|@OPEBKAYS?EVsA@m@G_AOiAAc@K_@?e@OwBO}@@KHMHETF|@|ATX^Zx@z@b@VXDlBBTCFE?KMGqBYe@Ma@_@cAwAIWIw@ISEg@K{GD_@@k@n@{BR_@P{@`AeBNe@V]^gAb@}@rAo@`@Gx@E`@I`CO"
+    },
+    "distance": 9696.4,
+    "moving_time": 3246,
+    "elapsed_time": 3439,
+    "total_elevation_gain": 141.0,
+    "average_speed": 2.987
+  },
+  {
     "id": 21241180644,
     "name": "Morning Run",
     "type": "Run",
