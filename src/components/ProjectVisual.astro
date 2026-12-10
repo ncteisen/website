@@ -15,6 +15,10 @@ const { label, subtle = false } = Astro.props;
 			<rect x="39" y="27" width="142" height="86" rx="3" class="postcard-outline" />
 			<path d="M112 42V98M54 50H92M54 61H84M54 72H92M127 78H166M127 90H158" class="postcard-line" />
 			<rect x="148" y="40" width="20" height="24" rx="1" class="postcard-stamp" />
+			<g class="postmark">
+				<circle cx="147" cy="56" r="12" />
+				<path d="M119 50q5-4 10 0t10 0m-20 6q5-4 10 0t10 0m-20 6q5-4 10 0t10 0" />
+			</g>
 		</svg>
 	)}
 	{label === 'sarahs-puzzle' && (
@@ -28,11 +32,12 @@ const { label, subtle = false } = Astro.props;
 				<rect x="22" y="22" width="22" height="22" />
 				<rect x="66" y="22" width="22" height="22" />
 				<rect x="0" y="44" width="22" height="22" class="filled" />
-				<rect x="22" y="44" width="22" height="22" />
-				<rect x="44" y="44" width="22" height="22" />
-				<rect x="66" y="44" width="22" height="22" />
-				<rect x="88" y="44" width="22" height="22" />
-				<rect x="110" y="44" width="22" height="22" />
+				{Array.from('SARAH').map((letter, index) => (
+					<g class="answer-cell" style={`--delay: ${index * 75}ms`}>
+						<rect x={22 + index * 22} y="44" width="22" height="22" />
+						<text x={33 + index * 22} y="56">{letter}</text>
+					</g>
+				))}
 				<rect x="66" y="66" width="22" height="22" />
 				<rect x="110" y="66" width="22" height="22" />
 				<rect x="22" y="88" width="22" height="22" />
@@ -42,7 +47,7 @@ const { label, subtle = false } = Astro.props;
 				<rect x="110" y="88" width="22" height="22" />
 			</g>
 			<circle cx="74" cy="29" r="2.5" class="accent-fill" />
-			<circle cx="119" cy="73" r="2.5" class="accent-fill" />
+			<circle cx="119" cy="73" r="2.5" class="accent-fill clue-dot" />
 			<circle cx="164" cy="117" r="2.5" class="accent-fill" />
 		</svg>
 	)}
@@ -57,7 +62,7 @@ const { label, subtle = false } = Astro.props;
 				<rect x="86" y="46" width="13" height="27" rx="2" />
 				<rect x="121" y="38" width="11" height="35" rx="2" />
 				<rect x="136" y="48" width="10" height="25" rx="2" />
-				<rect x="150" y="32" width="12" height="41" rx="2" />
+				<rect class="selected-book" x="150" y="32" width="12" height="41" rx="2" />
 				<rect x="68" y="89" width="13" height="27" rx="2" />
 				<rect x="85" y="95" width="10" height="21" rx="2" />
 				<rect x="99" y="82" width="12" height="34" rx="2" />
@@ -82,9 +87,9 @@ const { label, subtle = false } = Astro.props;
 				<rect x="70" y="74" width="36" height="36" rx="5" class="tile-hot" />
 				<rect x="114" y="74" width="36" height="36" rx="5" />
 			</g>
-			<text x="88" y="50">2</text>
-			<text x="132" y="50">4</text>
-			<text x="132" y="94">8</text>
+			<text class="tile-two" x="88" y="50">2</text>
+			<text class="tile-four" x="132" y="50">4</text>
+			<text class="tile-eight" x="132" y="94">8</text>
 		</svg>
 	)}
 
@@ -118,23 +123,39 @@ const { label, subtle = false } = Astro.props;
 	{label === 'next-read' && (
 		<svg class="diagram-svg" viewBox="0 0 220 140" role="presentation">
 			<g fill="none" stroke="currentColor" stroke-width="2">
-				<rect x="57" y="35" width="47" height="74" rx="3" transform="rotate(-12 80 72)" />
-				<rect x="113" y="28" width="47" height="78" rx="3" transform="rotate(10 136 67)" />
-				<path d="M69 56l22-5M72 65l18-4M122 50l24 4M124 84c2-19 21-15 20 3M47 117h126" />
+				<g class="left-book">
+					<rect x="57" y="35" width="47" height="74" rx="3" transform="rotate(-12 80 72)" />
+					<path d="M69 56l22-5M72 65l18-4" />
+				</g>
+				<g class="right-book">
+					<rect x="113" y="28" width="47" height="78" rx="3" transform="rotate(10 136 67)" />
+					<path d="M122 50l24 4M124 84c2-19 21-15 20 3" />
+					<path class="bookmark" d="M145 29h10v24l-5-5-5 5Z" transform="rotate(10 136 67)" />
+				</g>
+				<path d="M47 117h126" />
 			</g>
 		</svg>
 	)}
 
 	{label === 'date-my-globe' && (
 		<svg class="diagram-svg" viewBox="0 0 220 140" role="presentation">
+			<defs>
+				<clipPath id="project-globe-disc"><circle cx="110" cy="70" r="47" /></clipPath>
+			</defs>
 			<circle cx="110" cy="70" r="47" class="globe-orb" />
 			<ellipse cx="110" cy="70" rx="47" ry="17" class="globe-line" />
-			<ellipse cx="110" cy="70" rx="20" ry="47" class="globe-line" />
+			<ellipse cx="110" cy="70" rx="20" ry="47" class="globe-line meridian" />
 			<path class="globe-line" d="M66 54C88 61 113 61 154 53" />
 			<path class="globe-line" d="M66 87C91 80 120 80 154 88" />
-			<path class="globe-land land-old" d="M83 49C92 41 105 43 108 54C99 58 95 66 84 63C78 60 76 54 83 49Z" />
-			<path class="globe-land land-new" d="M119 75C129 68 145 70 151 82C146 94 130 99 120 91C114 86 113 80 119 75Z" />
-			<path class="globe-land land-context" d="M96 91C103 87 111 88 114 96C109 103 99 105 92 99C90 95 91 93 96 91Z" />
+			<g clip-path="url(#project-globe-disc)">
+				<g class="continents">
+					<path class="globe-land land-old" d="M83 49C92 41 105 43 108 54C99 58 95 66 84 63C78 60 76 54 83 49Z" />
+					<path class="globe-land land-new" d="M119 75C129 68 145 70 151 82C146 94 130 99 120 91C114 86 113 80 119 75Z" />
+					<path class="globe-land land-context" d="M96 91C103 87 111 88 114 96C109 103 99 105 92 99C90 95 91 93 96 91Z" />
+					<path class="globe-land land-new" d="M161 46Q178 34 190 50L182 66L168 70L158 60Z" />
+					<path class="globe-border" d="M175 40L171 51L178 57L174 69" />
+				</g>
+			</g>
 			<path class="timeline-line" d="M57 124H163" />
 			<circle cx="77" cy="124" r="4" class="timeline-dot muted" />
 			<circle cx="111" cy="124" r="5" class="timeline-dot active" />
@@ -171,19 +192,26 @@ const { label, subtle = false } = Astro.props;
 	{label === 'zingg' && (
 		<svg class="diagram-svg" viewBox="0 0 220 140" role="presentation">
 			<g class="cards">
-				<rect x="71" y="34" width="54" height="76" rx="7" transform="rotate(-10 98 72)" />
+				<g class="back-card">
+					<rect x="71" y="34" width="54" height="76" rx="7" transform="rotate(-10 98 72)" />
+				</g>
 				<rect x="92" y="28" width="54" height="76" rx="7" transform="rotate(8 119 66)" />
-				<rect x="112" y="40" width="54" height="76" rx="7" transform="rotate(18 139 78)" class="card-front" />
+				<g class="front-card">
+					<rect x="112" y="40" width="54" height="76" rx="7" transform="rotate(18 139 78)" class="card-front" />
+					<circle cx="139" cy="70" r="8" class="accent-fill" />
+					<path class="card-mark" d="M126 94H152M131 102H147" />
+				</g>
 			</g>
-			<circle cx="139" cy="70" r="8" class="accent-fill" />
-			<path class="card-mark" d="M126 94H152" />
-			<path class="card-mark" d="M131 102H147" />
 		</svg>
 	)}
 
 	{label === 'old-website' && (
 		<svg class="diagram-svg" viewBox="0 0 220 140" role="presentation">
 			<path class="archive-lid" d="M63 48H99L108 39H157V58H63Z" />
+			<g class="archive-letter">
+				<rect x="78" y="49" width="64" height="44" rx="2" />
+				<path d="M88 60H123M88 70H133" />
+			</g>
 			<path class="archive-box" d="M58 58H162L153 111H67Z" />
 			<g class="archive-pages">
 				<path d="M82 71H137" />
@@ -195,6 +223,26 @@ const { label, subtle = false } = Astro.props;
 		</svg>
 	)}
 </div>
+
+<script>
+	// Let touch users see the same gesture without intercepting the link's first tap.
+	if (matchMedia('(hover: none) and (prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
+		const observer = new IntersectionObserver((entries) => {
+			let delay = 0;
+			for (const { target, intersectionRatio } of entries) {
+				if (intersectionRatio < 0.8) continue;
+				observer.unobserve(target);
+				window.setTimeout(() => {
+					target.classList.add('is-previewing');
+					window.setTimeout(() => target.classList.remove('is-previewing'), 1300);
+				}, delay);
+				delay += 240;
+			}
+		}, { rootMargin: '0px 0px -64px 0px', threshold: 0.8 });
+
+		document.querySelectorAll('.project-diagram--subtle').forEach((diagram) => observer.observe(diagram));
+	}
+</script>
 
 <style>
 	.project-diagram {
@@ -328,9 +376,8 @@ const { label, subtle = false } = Astro.props;
 
 	.sarah-sprite {
 		image-rendering: auto;
-		transform: rotate(-6deg);
 		transform-box: fill-box;
-		transform-origin: center;
+		transform-origin: center bottom;
 	}
 
 	.cards rect,
@@ -467,6 +514,29 @@ const { label, subtle = false } = Astro.props;
 		stroke-linecap: round;
 	}
 
+	.postmark, .globe-border {
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 1;
+	}
+
+	.globe-border, .archive-letter path {
+		stroke: #151515;
+	}
+
+	.answer-cell text {
+		font-size: 18px;
+		fill: #151515;
+	}
+
+	.bookmark, .archive-letter {
+		fill: currentColor;
+	}
+
+	.postmark, .answer-cell text, .bookmark, .globe-border, .archive-letter {
+		opacity: 0;
+	}
+
 	.project-diagram--subtle {
 		width: 100%;
 		height: 100%;
@@ -479,4 +549,143 @@ const { label, subtle = false } = Astro.props;
 	.project-diagram--subtle .moby-scene { width: 52px; height: 52px; }
 	.project-diagram--subtle .moby-sprite { width: 44px; }
 	.project-diagram--subtle .moby-shadow { width: 36px; height: 5px; }
+
+	@media (prefers-reduced-motion: no-preference) {
+		.project-diagram--subtle {
+			transition: opacity 180ms, filter 180ms;
+		}
+
+		.postcard-stamp, .postmark, .answer-cell, .model-core, .meridian {
+			transform-box: fill-box;
+			transform-origin: center;
+		}
+
+		.selected-book, .left-book, .right-book, .back-card, .front-card, .archive-letter {
+			transform-box: fill-box;
+			transform-origin: center bottom;
+			transition: transform 360ms cubic-bezier(.22, 1.32, .36, 1), fill 240ms, opacity 180ms;
+		}
+
+		.postmark, .postcard-stamp, .answer-cell rect, .answer-cell text, .clue-dot, .bookmark, .globe-border {
+			transition: opacity 140ms, fill 160ms;
+		}
+
+		.tile-two, .tile-four, .tile-eight {
+			transition: transform 180ms ease-in-out;
+		}
+
+		.tile-two { transition-delay: 180ms; }
+		.tile-four { transition-delay: 90ms; }
+
+		.sarah-sprite {
+			/* Trace both jumps from the sprite's feet so leaving mid-hop retraces the arc. */
+			offset-path: path('M99 103 Q123 24 148 84 Q161 21 174 59');
+			offset-anchor: 50% 100%;
+			offset-rotate: 0deg;
+			transition: offset-distance 440ms ease-in-out;
+		}
+
+		.continents, .timeline-dot.active, .timeline-bracket {
+			transition: transform 600ms cubic-bezier(.45, 0, .15, 1);
+		}
+
+		:global(a:hover) .project-diagram--subtle,
+		:global(a:focus-visible) .project-diagram--subtle,
+		.project-diagram--subtle.is-previewing {
+			opacity: 1;
+			filter: saturate(1);
+
+			.postcard-stamp {
+				fill: color-mix(in srgb, var(--project-accent) 58%, #0a0a0a);
+				animation: stamp 420ms ease-in-out;
+			}
+			.postmark { opacity: 1; animation: postmark 160ms 340ms ease-out backwards; }
+
+			.clue-dot { opacity: 0; }
+			.answer-cell rect { fill: currentColor; transition-delay: var(--delay); }
+			.answer-cell text { opacity: 1; transition-delay: var(--delay); }
+			.answer-cell { animation: type-letter 220ms var(--delay) ease-out; }
+
+			.selected-book { transform: translate(5px, -18px) rotate(16deg); fill: var(--project-accent); }
+			.link-line { animation: follow-link 600ms ease-out; }
+
+			.tile-two { transform: translateY(44px); transition-delay: 0ms; }
+			.tile-four { transform: translateX(-44px); transition-delay: 130ms; }
+			.tile-eight { transform: translateY(-44px); transition-delay: 260ms; }
+
+			.sarah-sprite {
+				transform: scaleX(-1);
+				offset-distance: 100%;
+				transition-duration: 800ms;
+				/* Slow at each apex and pause briefly on the middle platform. */
+				transition-timing-function: linear(0, .18 10%, .3 20%, .37 30%, .45 40%, .592 50% 56%, .74 65%, .83 74%, .88 83%, .92 92%, 1);
+			}
+			.moby-sprite { animation: wave 800ms step-end; }
+
+			.left-book { transform: translateX(-5px) rotate(-12deg); }
+			.right-book { transform: translateY(-14px) rotate(-12deg); transition-delay: 70ms; }
+			.bookmark { opacity: 1; transition-delay: 200ms; }
+
+			.meridian { animation: turn 600ms ease-in-out; }
+			.continents { transform: translateX(-52px); }
+			.globe-border { opacity: 1; transition-delay: 420ms; }
+			.timeline-dot.active, .timeline-bracket { transform: translateX(34px); }
+
+			.token-stack rect { animation: token 300ms ease-in-out; }
+			.token-stack rect:nth-child(2) { animation-delay: 80ms; }
+			.token-stack rect:nth-child(3) { animation-delay: 160ms; }
+			.token-stack rect:nth-child(4) { animation-delay: 380ms; }
+			.token-stack rect:nth-child(5) { animation-delay: 460ms; }
+			.model-core { animation: compute 600ms 90ms ease-in-out; }
+			.prompt-cursor { animation: blink 320ms 400ms step-end 2; }
+
+			.back-card { transform: translate(-14px, 2px) rotate(-17deg); }
+			.front-card { transform: translate(10px, -6px) rotate(13deg); transition-delay: 55ms; }
+
+			.archive-letter { opacity: 1; transform: translateY(-35px) rotate(-6deg); }
+		}
+	}
+
+	@keyframes stamp {
+		40% { transform: translate(6px, -25px) rotate(14deg) scale(1.35); }
+		78% { transform: scale(.88); }
+	}
+
+	@keyframes postmark {
+		from { opacity: 0; transform: scale(1.6) rotate(-12deg); }
+	}
+
+	@keyframes type-letter {
+		45% { transform: scale(1.16); }
+	}
+
+	@keyframes follow-link {
+		50% { stroke: var(--project-accent); opacity: 1; }
+		to { stroke-dashoffset: -22; }
+	}
+
+	/* Moby's wave occupies the first four cells of row four in the 8 × 9 atlas. */
+	@keyframes wave {
+		0% { background-position: 0 37.5%; }
+		17%, 51% { background-position: calc(100% / 7) 37.5%; }
+		34%, 68% { background-position: calc(200% / 7) 37.5%; }
+		85% { background-position: calc(300% / 7) 37.5%; }
+	}
+
+	@keyframes turn {
+		50% { transform: scaleX(2.25); }
+	}
+
+	@keyframes token {
+		from, to { fill: rgba(226, 223, 216, 0.1); }
+		50% { fill: var(--project-accent); }
+	}
+
+	@keyframes compute {
+		50% { transform: rotate(60deg) scale(1.15); }
+	}
+
+	@keyframes blink {
+		50% { opacity: 0; }
+	}
 </style>
