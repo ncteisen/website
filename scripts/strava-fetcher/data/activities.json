@@ -1,5 +1,23 @@
 [
   {
+    "id": 21286941834,
+    "name": "Morning Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-09T14:50:16Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "uqpeFhlhjV@PDJEVHX?PBVLf@Ip@ER@VAF@HHJBPCtABl@Hd@NXDT?LGR@RBDZ^EPCh@ST?XAPB\\Nh@Dt@Gz@ZhCNpCG|@Kb@CP?RDbACj@EX?TH`@NNJ^HNRj@Zj@F`AHf@T`DCzCPjA@ZLZBPEn@BdATdB?VNl@?d@F~@ElALh@H`AAd@In@?x@Ph@Lh@LRLVFXBTChAOj@Qh@A^HhAc@VNr@h@~Aj@|BLlAJrAIrBETIFWBo@Ec@SUSo@y@e@e@c@{@YY]QM?gBpAa@d@e@rBCrALdBf@nCLnARn@F^VvELx@J`@R^pAfAZ^r@~APXDL?LCb@SdAUdB@H@?VwAFaANc@NGJA^M\\GL?XFVA`@HJ?FGToADm@FSJIXEDIDKL{AEmADSRI^IPOn@@NCRQ^c@\\s@^y@BUMu@Wi@[a@O[G}@G]Qc@EYB]VwANk@Ti@DSAq@Si@Ie@?MB_@Lc@LWV{@H[AEMWIa@k@wAUQKOIEWCi@JE?EO?q@[cECy@Ec@Kq@As@Ei@QkACkASuB[wGSuBGcBc@gFEgAMi@As@@c@U{CI}AIi@E{@M}AKqC]wEIcBKiAQaBIwBSqDQgCS_EKgASgD"
+    },
+    "distance": 6985.0,
+    "moving_time": 2268,
+    "elapsed_time": 2428,
+    "total_elevation_gain": 129.0,
+    "average_speed": 3.08
+  },
+  {
     "id": 21274639204,
     "name": "Morning Run",
     "type": "Run",
