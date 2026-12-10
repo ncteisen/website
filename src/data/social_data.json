@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T00:27:54.978815+00:00",
+  "last_updated": "2026-12-10T22:49:13.167373+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
@@ -4314,6 +4314,42 @@
   "goodreads": {
     "all_reviews": [
       {
+        "title": "Sense and Sensibility",
+        "author": "Jane Austen",
+        "rating": 3,
+        "read_at": "2026-12-04T00:00:00+00:00",
+        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1397245675l/14935._SY160_.jpg",
+        "link": "https://www.goodreads.com/review/show/9123258623",
+        "review": "Disappointed by this based on how much I love Pride and Prejudice! It feels lesser on all fronts:<br/>- the characters are not as interesting, charismatic, or sympathetic<br/>- the pacing is glacial<br/>- the prose is name dense<br/>- the ending is not satisfying<br/><br/>Obviously I am still going to watch both movie adaptations."
+      },
+      {
+        "title": "A Short Stay in Hell",
+        "author": "Steven L. Peck",
+        "rating": 4,
+        "read_at": "2026-11-22T00:00:00+00:00",
+        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1751978801l/13456414._SX98_.jpg",
+        "link": "https://www.goodreads.com/review/show/9124497987",
+        "review": "Borges for dumb guys (complimentary)"
+      },
+      {
+        "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
+        "author": "John Carreyrou",
+        "rating": 4,
+        "read_at": "2026-11-21T00:00:00+00:00",
+        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1523311515l/37976541._SX98_.jpg",
+        "link": "https://www.goodreads.com/review/show/9123332708",
+        "review": "What can I say, I\u2019m in my Elizabeth Holmes era \ud83e\udd37\u200d\u2640\ufe0f<br/><br/>Interesting read! I was losing steam halfway though, but then narrative got more personal (iykyk) and I finished it in two sittings.<br/><br/>Learning the specifics made it way harder to believe that Holmes was actually in the dark to any of the shady stuff, but that actually made the movie more interesting? It highlights the choices Fielder made in where not to push to keep the movie delightfully ambiguous on all levels."
+      },
+      {
+        "title": "Threshing Day (The Empyrean, #3.5)",
+        "author": "Rebecca Yarros",
+        "rating": 2.5,
+        "read_at": "2026-11-12T00:00:00+00:00",
+        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1792058405l/251172932._SX98_.jpg",
+        "link": "https://www.goodreads.com/review/show/9100430011",
+        "review": "Predictably inconsequential\u2026 I gotta stop reading prequels."
+      },
+      {
         "title": "East of Eden",
         "author": "John Steinbeck",
         "rating": 5,
@@ -5936,6 +5972,42 @@
     ],
     "recent_reviews": [
       {
+        "title": "Sense and Sensibility",
+        "author": "Jane Austen",
+        "rating": 3,
+        "read_at": "2026-12-04T00:00:00+00:00",
+        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1397245675l/14935._SY160_.jpg",
+        "link": "https://www.goodreads.com/review/show/9123258623",
+        "review": "Disappointed by this based on how much I love Pride and Prejudice! It feels lesser on all fronts:<br/>- the characters are not as interesting, charismatic, or sympathetic<br/>- the pacing is glacial<br/>- the prose is name dense<br/>- the ending is not satisfying<br/><br/>Obviously I am still going to watch both movie adaptations."
+      },
+      {
+        "title": "A Short Stay in Hell",
+        "author": "Steven L. Peck",
+        "rating": 4,
+        "read_at": "2026-11-22T00:00:00+00:00",
+        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1751978801l/13456414._SX98_.jpg",
+        "link": "https://www.goodreads.com/review/show/9124497987",
+        "review": "Borges for dumb guys (complimentary)"
+      },
+      {
+        "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
+        "author": "John Carreyrou",
+        "rating": 4,
+        "read_at": "2026-11-21T00:00:00+00:00",
+        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1523311515l/37976541._SX98_.jpg",
+        "link": "https://www.goodreads.com/review/show/9123332708",
+        "review": "What can I say, I\u2019m in my Elizabeth Holmes era \ud83e\udd37\u200d\u2640\ufe0f<br/><br/>Interesting read! I was losing steam halfway though, but then narrative got more personal (iykyk) and I finished it in two sittings.<br/><br/>Learning the specifics made it way harder to believe that Holmes was actually in the dark to any of the shady stuff, but that actually made the movie more interesting? It highlights the choices Fielder made in where not to push to keep the movie delightfully ambiguous on all levels."
+      },
+      {
+        "title": "Threshing Day (The Empyrean, #3.5)",
+        "author": "Rebecca Yarros",
+        "rating": 2.5,
+        "read_at": "2026-11-12T00:00:00+00:00",
+        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1792058405l/251172932._SX98_.jpg",
+        "link": "https://www.goodreads.com/review/show/9100430011",
+        "review": "Predictably inconsequential\u2026 I gotta stop reading prequels."
+      },
+      {
         "title": "East of Eden",
         "author": "John Steinbeck",
         "rating": 5,
@@ -5970,50 +6042,14 @@
         "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1761863582l/242693052.jpg",
         "link": "https://www.goodreads.com/review/show/8747238533?utm_medium=api&utm_source=rss",
         "review": "3.5 rounded up to 4 because Goodreads is brave and doesn\u2019t allow half stars.<br/><br/>Ann Patchett\u2019s books are so consistently enjoyable. Upscale beach reads (complimentary)."
-      },
-      {
-        "title": "The Making of the Atomic Bomb",
-        "author": "Richard Rhodes",
-        "rating": 5,
-        "read_at": "2026-06-30T00:00:00+00:00",
-        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1440621221l/16884.jpg",
-        "link": "https://www.goodreads.com/review/show/8580327422?utm_medium=api&utm_source=rss",
-        "review": "Man, what a journey this one was. Couple of thoughts, in no particular order:<br/>- Neutron chain reaction was proposed very early on (by Leo Szilard in 1933, only one year after the particle was discovered). It took nearly 10 years of subsequent research until Fermi achieved it practically.<br/>- The race for the first lab to split the atom (or rather, to recognize uranium fission) was decided by a matter of WEEKS.<br/>- A powerful bomb was imagined in the days after fission was recognized, but many brilliant, Nobel prize-winning scientists (Fermi, Bohr, Heisenberg) discounted it actually being feasible to industrialize and produce.<br/>- Lots of the physicists were in their 20s and 30s while discovering major precursors to the atomic age.<br/>- The importance of parallel development (both in terms of Uranium vs Plutonium and also the three different technologies pursued for Uranium enrichment).<br/>- The early inclusion of details about technological breakthroughs leading to horrifying chemical warfare in WW1 was poignant. The comparison was never made overtly, but it reinforces the pattern of science milestones leading to more efficient or terrible killings. The duality of science. Fritz invented the Haber process which feeds the world, but also architected the weaponization of heavier-than-air chlorine in the Second Battle of Ypres.<br/><br/>Anyway, not sure if reading this book helped or worsened my SF-tech-twitter-induced AI psychosis."
-      },
-      {
-        "title": "Harry Potter and the Prisoner of Azkaban (Harry Potter, #3)",
-        "author": "J.K. Rowling",
-        "rating": 5,
-        "read_at": "2026-05-12T00:00:00+00:00",
-        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1630547330l/5.jpg",
-        "link": "https://www.goodreads.com/review/show/1654363398?utm_medium=api&utm_source=rss",
-        "review": "Full-cast Dolby audiobook. Iwan Rheon as Lupin was distracting at first, because I couldn't separate his voice from Ramsay Bolton, but eventually I came around and enjoyed the casting choice. Unfortunately his performance was overshadowed by Matt Berry, who is genuinely the perfect voice for Sir Cadogan."
-      },
-      {
-        "title": "Transcription",
-        "author": "Ben Lerner",
-        "rating": 4,
-        "read_at": "2026-04-27T00:00:00+00:00",
-        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1754068063l/231387262.jpg",
-        "link": "https://www.goodreads.com/review/show/8458562550?utm_medium=api&utm_source=rss",
-        "review": "On-brand Lerner, through and through. All the way from the high level themes (parenting struggles, the impact of technology on our lives, metatextuality, etc etc) to particular tropes (the main character inexplicably lying, someone confessing something important to someone who doesn't or can't hear it, the experience of looking at art, etc etc).<br/><br/>All in all, I really liked it, because I love the way he writes about the world. But his last two books contain less connective tissue than his first two, and therefore they were less memorable. They feel more like profound snippets and musings as opposed to fully realized novels that contain characters who undergo change."
-      },
-      {
-        "title": "Harry Potter and the Chamber of Secrets (Harry Potter, #2)",
-        "author": "J.K. Rowling",
-        "rating": 5,
-        "read_at": "2026-04-15T00:00:00+00:00",
-        "image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1474169725l/15881.jpg",
-        "link": "https://www.goodreads.com/review/show/1654363230?utm_medium=api&utm_source=rss",
-        "review": "Full-cast Dolby audiobook. Kit Harrington does a good Lockhart."
       }
     ],
     "profile_url": "https://www.goodreads.com/user/show/44763252-noah-eisen",
     "stats": {
-      "total_ratings": 291,
-      "average_rating": 4.16,
-      "total_reviews": 133,
-      "books_this_year": 14
+      "total_ratings": 295,
+      "average_rating": 4.15,
+      "total_reviews": 137,
+      "books_this_year": 18
     }
   },
   "strava": {

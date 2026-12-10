@@ -48,8 +48,9 @@ def report_cached_books(books: list[dict]) -> None:
         not isinstance(book, dict)
         or not isinstance(book.get('book_id'), str) or not book['book_id']
         or not isinstance(book.get('title'), str) or not book['title']
-        or type(book.get('user_rating')) is not int
+        or type(book.get('user_rating')) not in (int, float)
         or not 0 <= book['user_rating'] <= 5
+        or book['user_rating'] % 0.5 != 0
         for book in books
     ):
         raise RuntimeError('Cannot use Goodreads cached-only mode without a valid nonempty cache')

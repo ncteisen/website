@@ -1,5 +1,53 @@
 [
   {
+    "book_id": "14935",
+    "title": "Sense and Sensibility",
+    "author_name": "Jane Austen",
+    "user_rating": 3,
+    "user_read_at": "2026-12-04T00:00:00+00:00",
+    "user_date_added": "2026-11-22",
+    "user_shelves": null,
+    "user_review": "Disappointed by this based on how much I love Pride and Prejudice! It feels lesser on all fronts:<br/>- the characters are not as interesting, charismatic, or sympathetic<br/>- the pacing is glacial<br/>- the prose is name dense<br/>- the ending is not satisfying<br/><br/>Obviously I am still going to watch both movie adaptations.",
+    "book_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1397245675l/14935._SY160_.jpg",
+    "guid": "https://www.goodreads.com/review/show/9123258623"
+  },
+  {
+    "book_id": "13456414",
+    "title": "A Short Stay in Hell",
+    "author_name": "Steven L. Peck",
+    "user_rating": 4,
+    "user_read_at": "2026-11-22T00:00:00+00:00",
+    "user_date_added": "2026-11-22",
+    "user_shelves": null,
+    "user_review": "Borges for dumb guys (complimentary)",
+    "book_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1751978801l/13456414._SX98_.jpg",
+    "guid": "https://www.goodreads.com/review/show/9124497987"
+  },
+  {
+    "book_id": "37976541",
+    "title": "Bad Blood: Secrets and Lies in a Silicon Valley Startup",
+    "author_name": "John Carreyrou",
+    "user_rating": 4,
+    "user_read_at": "2026-11-21T00:00:00+00:00",
+    "user_date_added": "2026-11-22",
+    "user_shelves": null,
+    "user_review": "What can I say, I\u2019m in my Elizabeth Holmes era \ud83e\udd37\u200d\u2640\ufe0f<br/><br/>Interesting read! I was losing steam halfway though, but then narrative got more personal (iykyk) and I finished it in two sittings.<br/><br/>Learning the specifics made it way harder to believe that Holmes was actually in the dark to any of the shady stuff, but that actually made the movie more interesting? It highlights the choices Fielder made in where not to push to keep the movie delightfully ambiguous on all levels.",
+    "book_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1523311515l/37976541._SX98_.jpg",
+    "guid": "https://www.goodreads.com/review/show/9123332708"
+  },
+  {
+    "book_id": "251172932",
+    "title": "Threshing Day (The Empyrean, #3.5)",
+    "author_name": "Rebecca Yarros",
+    "user_rating": 2.5,
+    "user_read_at": "2026-11-12T00:00:00+00:00",
+    "user_date_added": "2026-11-12",
+    "user_shelves": null,
+    "user_review": "Predictably inconsequential\u2026 I gotta stop reading prequels.",
+    "book_image_url": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1792058405l/251172932._SX98_.jpg",
+    "guid": "https://www.goodreads.com/review/show/9100430011"
+  },
+  {
     "book_id": "4406",
     "title": "East of Eden",
     "author_name": "John Steinbeck",

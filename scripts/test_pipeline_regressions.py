@@ -440,6 +440,21 @@ def test_goodreads_shelf_refresh_is_not_full_inventory(monkeypatch, tmp_path):
     assert len(json.loads(path.read_text())) == 1
 
 
+def test_goodreads_cached_half_stars_reach_the_site(monkeypatch):
+    books = [book(user_rating=2.5)]
+    gf.report_cached_books(books)
+    monkeypatch.setattr(gp, 'load_books_data', lambda: books)
+    data = gp.get_goodreads_data()
+    assert data['recent_reviews'][0]['rating'] == 2.5
+    assert data['stats']['average_rating'] == 2.5
+
+
+@pytest.mark.parametrize('rating', [True, '2.5', -0.5, 2.25, 5.5])
+def test_goodreads_cache_rejects_invalid_ratings(rating):
+    with pytest.raises(RuntimeError, match='valid nonempty cache'):
+        gf.report_cached_books([book(user_rating=rating)])
+
+
 def test_goodreads_cached_only_avoids_network_preserves_data_and_reports_staleness(monkeypatch, tmp_path, capsys):
     path = tmp_path / 'books.json'
     original = json.dumps([book()], indent=4) + '\n'
