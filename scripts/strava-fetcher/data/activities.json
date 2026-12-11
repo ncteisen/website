@@ -1,5 +1,23 @@
 [
   {
+    "id": 21298590054,
+    "name": "Dawgs are back",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-10T14:48:32Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "mlpeF`ghjVHbA@n@NjAH~BLxA?h@X`FNpARtB@h@Lz@HrA?f@NtAFvBHpAL^?f@FRCh@FzBPbBJrCTtB@j@N|@A`@HZBn@HVLNx@KrAe@bCIv@Of@A~BU|@Qh@C|@QfCWp@QnDk@~Ec@VHZ\\~@l@x@p@NTn@\\b@Hj@Pn@IRHh@@~@INOH?Z?LTv@u@TOd@SXBvA~@xBz@v@J^Rn@n@Zh@Lh@Dn@HRAPHFnAJxA_@t@]l@g@Z]l@QHIPUV{@JKd@Yt@Sb@UTSHQ`AiADO?o@]_BB_@JMLCJBPTLn@j@nEAZGV}@zAM`@AN@RLZLL\\BrBc@zAo@p@e@JS@i@g@eBa@[S@SGGBAX_@hAOt@Cd@LTHDRAjAy@f@QHBDJI`@_Ap@}@^oCr@WLALDLTHJJ?VEDi@JDb@Qx@C|@OX_@ZCHFn@^z@HL\\TJTDZz@xARv@Ht@d@d@Px@^\\f@jAHz@Gr@GJQJk@JYAcAT[MOSIUa@u@GBGTUQILu@{@k@@a@k@CDOh@SFRf@Nh@G\\]b@UPaARK\\@TNTFVBhAPtA?ZCJ@j@FNd@r@@HCz@Mx@IZA^E^Jr@C`@@XTj@NFED_@IOOK_@GEJt@@HZ^`@V\\b@v@l@p@HNJJTEVc@Vs@LWRaBb@u@j@GPk@l@s@X_@OU_@_@aAMiAOe@OMG?i@\\Y^[RaABe@TIEEKGg@ISo@WS?y@RSCMBUA[SCOBWScBBKR[D_@e@cAIi@?YZm@TeANa@PKTALQNA?KRJv@`APHLGBgAEo@Fg@GWA[Ss@BQLYH_@GKYCaA_AYo@KGWc@AQD\\XXHj@Xj@Lx@EDKAK_@Wg@WSOW]Ci@eAMc@IQEs@K]Ae@Q}@@y@Ce@G[BAyAFSFkAFm@J{@Dy@FWHo@NaCRi@LY?g@N{BB}@VqCXSYE?MBYT_@Hs@Ve@F]A]Hi@Be@Ho@TYGy@FWAcARmBJqA^MICQ?OMaBWgA?qAC[IcAOo@Gy@Fo@SqADk@MeAO{BIyAA{@I]e@yFOo@Eu@?yAMqA?u@YqB?s@GsAKgAAi@Mw@@[Gc@QkEKi@UyDIc@U_EGgCUuBAwAWeCAq@Mc@WsF"
+    },
+    "distance": 11151.9,
+    "moving_time": 4051,
+    "elapsed_time": 4228,
+    "total_elevation_gain": 285.0,
+    "average_speed": 2.753
+  },
+  {
     "id": 21286941834,
     "name": "Morning Run",
     "type": "Run",
