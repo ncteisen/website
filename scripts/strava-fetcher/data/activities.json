@@ -1,5 +1,23 @@
 [
   {
+    "id": 21313947154,
+    "name": "Cleanse",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-11T23:35:47Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "mtpeFxmhjVATV^Pd@?BEDAVBb@Jn@EDBFHDFTG@CF@b@RlAGXKRKh@@LHT@\\R|@A^Dx@EPH\\Zx@Fj@GV@XLj@Pb@DZHX?`@Sd@?j@IJ@VET?b@EXC~@Nj@@ZBRLT?ZFd@PTRj@Vb@Tn@BNAZFr@CRANDLED@DRz@?JLXBh@?t@DNCX@DBXMJ?v@FXLT@LARBZ?THl@Aj@Lj@Dz@DNEVD|@ATDl@?b@VtAAf@Mr@?d@PfAl@lATv@Ir@_@XI\\KREV?b@Hh@AJ@NNVBJPVLh@EJCX^dAD\\Z`ANpAD~@En@Bp@Ef@GVSNYBS?QE[OQ]a@_@iA_BOOEMYOQC[Fk@VEJGFOLMDKNKFYpA?RCDGTClAHrAV`BJlAH`@R`BFT@|@NdAJrAJv@Nf@TXPN\\PNLXLt@vANd@T`@BJAb@Eb@Qt@K`A]dBQrA]hAYzBKbB?d@BHDBDEFm@D}@NwBJo@nAyGRqAJe@FErA[d@BREh@NNIBKFg@Lu@@[FIZKJOFe@FeAAcADSNGf@ILOl@?TQp@}@\\s@Re@B]Gc@EOs@cAM]IgAGWQk@AKJeAHg@v@qBXe@f@s@DSFw@Gs@GWEy@Ie@IIUIKMMWY_A}@w@S?a@DC?EGIiA?w@OaBGmAMwAOaCI[Gm@@i@_@gFQoDMuACw@OqB?i@Ks@MsACkAKo@MqCI{@KoBGg@Ak@OiCU_CAg@E]QiDIc@Aq@E]KyBOgB?YYmCKsC[oDUcEM_AAU"
+    },
+    "distance": 7033.1,
+    "moving_time": 2304,
+    "elapsed_time": 2417,
+    "total_elevation_gain": 66.0,
+    "average_speed": 3.053
+  },
+  {
     "id": 21298590054,
     "name": "Dawgs are back",
     "type": "Run",
