@@ -1,5 +1,23 @@
 [
   {
+    "id": 21336194405,
+    "name": "Lunch Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-13T19:57:55Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "crpeFllhjVJhADpALfABp@DTB|@Ad@Jn@@ZR~B@h@P`C?l@D^El@DnAPbADt@DpCU`BF`AG`A?d@DVh@bA`@fAFv@Jv@Bz@FV@d@Dd@BfAGrB@DTXDn@Lf@Cr@B\\B`BZbBFf@Dv@Ct@@^Hf@Hz@@p@Mx@?RHj@F^HVR`@Z|AATIh@g@tA@n@HbARp@Ch@Hv@TpAHVJr@LvB?`AG`AGHSHIBYAUI]S_@_@eAwAQOc@k@_@KS@}A|@c@h@Q`@M|@IXE~@FvAJv@b@jCFn@RpAPfCJx@@`@PnAFPPTPPz@l@`@b@l@vAT^FZA\\S|@MhASlAiAzFWfDA^@BFBD?BEBSEyAFm@R_B~AqI?mALWToAFo@DgAPsBJw@PoBr@eGBi@?{@NyADs@KoBE]B[F[A{AOwBm@kCWq@Mg@O]DONGHMCUKe@Ec@EQUa@Ko@EOe@k@GMAcACi@?_BC[Qe@CU@q@Es@D]@iADYFkAAYKk@IQSYGSI_@KgACwAOw@KaA?_@LeA?YK[e@w@QuBA]Im@DkBMq@?u@QoA@iAHcAEwAOu@Mg@QgAIYYc@EOEg@@k@Ka@MqACeBGSIg@GKKIe@ISAMCG?QDQ@GDu@BKCGu@EmAO}A?a@"
+    },
+    "distance": 6319.5,
+    "moving_time": 2019,
+    "elapsed_time": 2058,
+    "total_elevation_gain": 56.0,
+    "average_speed": 3.13
+  },
+  {
     "id": 21323305765,
     "name": "Nightmare convo rotation for Sarah",
     "type": "Run",
