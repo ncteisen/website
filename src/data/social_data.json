@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T19:44:38.456084+00:00",
+  "last_updated": "2026-12-17T16:10:40.201316+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
@@ -8028,11 +8028,11 @@
           "elevation_gain": 546562.0
         },
         "recent": {
-          "count": 22,
-          "distance": 119.25,
-          "moving_time": 65406,
-          "elapsed_time": 71712,
-          "elevation_gain": 8281.0
+          "count": 21,
+          "distance": 114.25,
+          "moving_time": 62799,
+          "elapsed_time": 68887,
+          "elevation_gain": 8159.0
         }
       },
       "biking": {
