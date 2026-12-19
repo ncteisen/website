@@ -1,5 +1,23 @@
 [
   {
+    "id": 21393482250,
+    "name": "Afternoon Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-18T23:58:47Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "wqpeF`lhjVCLAj@Fn@DlAFf@Ld@E`AFVDl@DRNX@PArABx@FhA@j@LrA@pACRAVZjCBtADVCz@C\\GL?^KJALHr@Af@Et@@^Tn@`@v@\\fAPnCDX?RPpABjDPvAPj@Cb@@b@E|@Fr@HXFZJZFtAEnAZbC?TMLGXEh@?Lf@vBVn@XdA?NMn@_@|@ER?f@ZxBIRCRFXR\\V~AJb@LdAFp@JZ@LGtAI`@EHIDSDO@WASIa@WWa@UUU_@OMEUOMKSa@a@YIWBODoA|@e@h@Uj@UzAAd@?d@Hz@J`AJd@Bh@DJPvAp@fECVBz@Dd@PdALVX\\dAr@TVTb@Vn@`@t@DRA\\W~A}AdIU|AQ~B?d@BDB@HKB_BFs@PoAn@oD^cBf@}CFIHG`@G^APCVDRAd@HN?HGDK@[T{@Dm@DEb@OFOFmAAqADa@NUNGXCl@BXG^[NQNa@R]BMRc@Fc@Io@Wm@[_@MUEy@_@sAASLoARm@Jm@d@eAv@gAJSBc@Ai@M}@?a@CQi@}@SECECIIKIi@O]SOOOKGMCo@HEGGk@KyAGsBIc@Eq@Eq@?g@OoAAi@CMGMAUEU@a@OyAGkCOaBGqAESAy@Ik@QuCYkCC_AK_B?}@Eu@Km@Au@SwBMyBGeBOiBAk@Ii@KmBG]Aa@IaACcASyBK{BI{@?UUsBAq@Gc@Ei@WoFW}B"
+    },
+    "distance": 7267.8,
+    "moving_time": 2369,
+    "elapsed_time": 2481,
+    "total_elevation_gain": 62.0,
+    "average_speed": 3.068
+  },
+  {
     "id": 21379000312,
     "name": "Morning Run",
     "type": "Run",

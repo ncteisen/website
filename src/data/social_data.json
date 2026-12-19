@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T16:00:27.830396+00:00",
+  "last_updated": "2026-12-19T15:16:50.900222+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
@@ -6055,6 +6055,21 @@
   "strava": {
     "all_activities": [
       {
+        "id": 21393482250,
+        "name": "Afternoon Run",
+        "type": "Run",
+        "distance": 4.52,
+        "moving_time": 2369,
+        "elapsed_time": 2481,
+        "elevation_gain": 203.0,
+        "average_pace": 8.74,
+        "start_date": "2026-12-18T23:58:47Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "wqpeF`lhjVCLAj@Fn@DlAFf@Ld@E`AFVDl@DRNX@PArABx@FhA@j@LrA@pACRAVZjCBtADVCz@C\\GL?^KJALHr@Af@Et@@^Tn@`@v@\\fAPnCDX?RPpABjDPvAPj@Cb@@b@E|@Fr@HXFZJZFtAEnAZbC?TMLGXEh@?Lf@vBVn@XdA?NMn@_@|@ER?f@ZxBIRCRFXR\\V~AJb@LdAFp@JZ@LGtAI`@EHIDSDO@WASIa@WWa@UUU_@OMEUOMKSa@a@YIWBODoA|@e@h@Uj@UzAAd@?d@Hz@J`AJd@Bh@DJPvAp@fECVBz@Dd@PdALVX\\dAr@TVTb@Vn@`@t@DRA\\W~A}AdIU|AQ~B?d@BDB@HKB_BFs@PoAn@oD^cBf@}CFIHG`@G^APCVDRAd@HN?HGDK@[T{@Dm@DEb@OFOFmAAqADa@NUNGXCl@BXG^[NQNa@R]BMRc@Fc@Io@Wm@[_@MUEy@_@sAASLoARm@Jm@d@eAv@gAJSBc@Ai@M}@?a@CQi@}@SECECIIKIi@O]SOOOKGMCo@HEGGk@KyAGsBIc@Eq@Eq@?g@OoAAi@CMGMAUEU@a@OyAGkCOaBGqAESAy@Ik@QuCYkCC_AK_B?}@Eu@Km@Au@SwBMyBGeBOiBAk@Ii@KmBG]Aa@IaACcASyBK{BI{@?UUsBAq@Gc@Ei@WoFW}B"
+        }
+      },
+      {
         "id": 21379000312,
         "name": "Morning Run",
         "type": "Run",
@@ -7538,21 +7553,6 @@
         "map": {
           "summary_polyline": "iacwJonhr@IABu@YQA\\Ka@LV`@WxDfCvFpAtBnB\\C`BtAjAn@f@IjA~@r@nAbGnBn@EhClCbBb@j@z@j@Nd@n@lACbBrCbAj@h@EVh@bDP`CnAZh@dA^^[h@JrAz@bE_@n@Jz@t@jB]z@v@lDpAtFhArD?`@m@bFaBhD\\~C_AhAd@dFFl@Xd@d@@`@|AxAbANPr@jBFb@\\z@Yv@^fAi@jAJtBmBTy@vA?d@k@|B}AxDApB|AZCRb@^Uv@^Xi@fBs@bE}BhAkAz@KbAf@xC]vCqAtAuBz@cC~Aq@hA`@h@p@bCQfBoAnCK~TfG|Ae@tB\\lAhAXnAf@l@dCxBj@H|@fAv@Ex@l@xBhAf@G`AzAbBfALd@fBfB|@tBVxAd@nAh@n@`@nBvAhE~AtA`B\\xBvAXlAl@Tf@|AfAbBfAn@~AhDlAhGHjAx@|@?`AZz@TG^fBVtE~@dDl@|CZ~Bn@xAN|Dx@`FHhC\\hCbAfC`@rB|@~@P|AIvA~@xBRdBp@vAl@vCv@dGBdCjAbEb@jCrAvDVpCXv@BfAdAtCDx@PIPv@f@lKh@dAzAzFFrAVh@XdCh@nA`@pCNHLn@Z\\`@vAVPz@~B|@bEHlAx@tCVtBn@~AhBhCj@^j@zAbA\\z@~@Xr@l@bCF~@|BvE`@xBtAvDp@|@TdAXn@^Nf@tAt@fAjBtAvAbD^dBZ^z@pD`@RfA`Db@n@ZzA|@jA^Fl@xBvAlBj@rBd@b@l@lBjC|DLx@RLbAbEOdANdAz@hBWnDhC`VCf@z@dDd@b@zA`Fx@xERjC`@U?t@p@pAZzAlAzDRFt@lCxAhKh@pMN`KVjBT|GF|JUxE?dKNt@b@FHnAGnAYv@FbC_@|BEx@ExBJRa@xBJEIxFBrBXtEPj@AzDV`ED~LObHPdFk@pK]xDsAzDe@d@i@fEg@h@Op@g@dEo@xKONJjCWxBAfGLjAPfJVjC?pC\\jCFtFl@|CZjD~@|DPrCMtBIpG@lDTj@CdC_@xDBv@k@xAeBxLo@jAwBvL?t@}@rIi@bBOzE]vAGxAWvAWVBn@Y`@Mx@]vIWxAMbFc@zEUzIFj@]zDRbBf@`ATnBXt@n@d@pAjChEfF\\dBn@xAvAhC^Xx@lCZpB`AlCr@Bz@y@"
         }
-      },
-      {
-        "id": 19201644529,
-        "name": "Norway Day 3: Glitterheim -> Spiterstulen",
-        "type": "Hike",
-        "distance": 10.26,
-        "moving_time": 18677,
-        "elapsed_time": 23996,
-        "elevation_gain": 3717.0,
-        "average_pace": 30.34,
-        "start_date": "2026-07-06T07:17:34Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "stbwJe`us@P~@eAhHg@xDWzGk@bADl@q@f@Iv@E|KWfCq@xD_AbBGfAyAbFm@lE}AfGsA|@gAHYg@e@E}@yAo@IMi@oBIw@R[i@o@Ym@AiAp@YUmAfBQKOv@c@Do@hB]HiAtA]z@uBt@{@B}AjBcB|@yA@yAfBwAl@sA~BSz@w@~@YdAcBdBiBbG}AdAWdBk@bASfAmA|@mBfFeAdBKbAg@j@Ed@_@A{@t@oA~BaBDS`Bk@TcArA_AtDQ|Aa@|@aAn@yB?}@Vg@^cAfBm@vBq@dA}@n@OfBk@v@eAAOr@}@~B[NAf@gClCy@nEOxCg@|DoBxEO~BeAlF_AdBi@Xk@lFYP]|Am@lHwAnBW`Bo@~@U|@{@bAeAt@i@tB_AzAQbBm@rACjFYl@IfBJzEm@`Ce@`@a@bCc@t@SnDVlH|@xGIbDRpBdApEfAdK\\xEz@dQIrA[FGt@MbGUdBOpFHhNUdPu@jHw@pEt@xDBhKnBfDt@bDInMN|B[`DJ`DMbKQzBHlCGnFu@tMEtEWlBYbENbGZ`AMlA\\pFEhCVjBHtGXvA@rB\\fAArBV`CBhIVnCPXBhAn@vADf@_@hERbGj@tAh@rFh@|@EbHh@xBEtBX|@DbB\\d@H~DlB~L?bA^vA@`@YVHn@GpC_AN^nAG~@r@rEx@RJ`@A|BTj@LvDVz@Mj@Rd@A|CTxB@xA[xBPj@EpB|@~Et@hB`@tBpAnPFnFSfBEfDH|F`AjIK`Lr@jHdA~@j@`Bf@xBx@rHZZvBlGHzAfA~DX|DQnBhCpJ\\nCzA|Fp@~HfAlGH`BvBjKb@bFN|GtDrMF`Dt@fDTXHlAUtA]Zg@S_At@q@tAs@h@oAzCOdIq@`GH`AOjDm@dBe@tCq@dNk@zCAbFWzA[nHVlANnC@zF]nBLbJWhFT`HO`AL|Cs@bEY~INz@ErC]bCKvGTdBIx@HrBTbAL~C`@lAR~BdBxIrDrJ@h@VLbAvA\\rAt@\\t@lArBnEJ~@TN@`@hAhCt@ZxAdCnDtD\\B|@hATdAhArCr@f@bAjCZjAb@D~@|@h@`ALhBx@rBDbBf@xAKdD`@j@HxAf@z@Cv@b@`CMbCLHEh@L|@BjG[zAVhCO^bAlH`@|AJfChD|DvKxMhCtD|CtC~DtF|DtDnGlBp@K"
-        }
       }
     ],
     "longest_run": {
@@ -7646,6 +7646,21 @@
       }
     },
     "recent_runs": [
+      {
+        "id": 21393482250,
+        "name": "Afternoon Run",
+        "type": "Run",
+        "distance": 4.52,
+        "moving_time": 2369,
+        "elapsed_time": 2481,
+        "elevation_gain": 203.0,
+        "average_pace": 8.74,
+        "start_date": "2026-12-18T23:58:47Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "wqpeF`lhjVCLAj@Fn@DlAFf@Ld@E`AFVDl@DRNX@PArABx@FhA@j@LrA@pACRAVZjCBtADVCz@C\\GL?^KJALHr@Af@Et@@^Tn@`@v@\\fAPnCDX?RPpABjDPvAPj@Cb@@b@E|@Fr@HXFZJZFtAEnAZbC?TMLGXEh@?Lf@vBVn@XdA?NMn@_@|@ER?f@ZxBIRCRFXR\\V~AJb@LdAFp@JZ@LGtAI`@EHIDSDO@WASIa@WWa@UUU_@OMEUOMKSa@a@YIWBODoA|@e@h@Uj@UzAAd@?d@Hz@J`AJd@Bh@DJPvAp@fECVBz@Dd@PdALVX\\dAr@TVTb@Vn@`@t@DRA\\W~A}AdIU|AQ~B?d@BDB@HKB_BFs@PoAn@oD^cBf@}CFIHG`@G^APCVDRAd@HN?HGDK@[T{@Dm@DEb@OFOFmAAqADa@NUNGXCl@BXG^[NQNa@R]BMRc@Fc@Io@Wm@[_@MUEy@_@sAASLoARm@Jm@d@eAv@gAJSBc@Ai@M}@?a@CQi@}@SECECIIKIi@O]SOOOKGMCo@HEGGk@KyAGsBIc@Eq@Eq@?g@OoAAi@CMGMAUEU@a@OyAGkCOaBGqAESAy@Ik@QuCYkCC_AK_B?}@Eu@Km@Au@SwBMyBGeBOiBAk@Ii@KmBG]Aa@IaACcASyBK{BI{@?UUsBAq@Gc@Ei@WoFW}B"
+        }
+      },
       {
         "id": 21379000312,
         "name": "Morning Run",
@@ -7749,21 +7764,6 @@
         "commute": false,
         "map": {
           "summary_polyline": "mlpeF`ghjVHbA@n@NjAH~BLxA?h@X`FNpARtB@h@Lz@HrA?f@NtAFvBHpAL^?f@FRCh@FzBPbBJrCTtB@j@N|@A`@HZBn@HVLNx@KrAe@bCIv@Of@A~BU|@Qh@C|@QfCWp@QnDk@~Ec@VHZ\\~@l@x@p@NTn@\\b@Hj@Pn@IRHh@@~@INOH?Z?LTv@u@TOd@SXBvA~@xBz@v@J^Rn@n@Zh@Lh@Dn@HRAPHFnAJxA_@t@]l@g@Z]l@QHIPUV{@JKd@Yt@Sb@UTSHQ`AiADO?o@]_BB_@JMLCJBPTLn@j@nEAZGV}@zAM`@AN@RLZLL\\BrBc@zAo@p@e@JS@i@g@eBa@[S@SGGBAX_@hAOt@Cd@LTHDRAjAy@f@QHBDJI`@_Ap@}@^oCr@WLALDLTHJJ?VEDi@JDb@Qx@C|@OX_@ZCHFn@^z@HL\\TJTDZz@xARv@Ht@d@d@Px@^\\f@jAHz@Gr@GJQJk@JYAcAT[MOSIUa@u@GBGTUQILu@{@k@@a@k@CDOh@SFRf@Nh@G\\]b@UPaARK\\@TNTFVBhAPtA?ZCJ@j@FNd@r@@HCz@Mx@IZA^E^Jr@C`@@XTj@NFED_@IOOK_@GEJt@@HZ^`@V\\b@v@l@p@HNJJTEVc@Vs@LWRaBb@u@j@GPk@l@s@X_@OU_@_@aAMiAOe@OMG?i@\\Y^[RaABe@TIEEKGg@ISo@WS?y@RSCMBUA[SCOBWScBBKR[D_@e@cAIi@?YZm@TeANa@PKTALQNA?KRJv@`APHLGBgAEo@Fg@GWA[Ss@BQLYH_@GKYCaA_AYo@KGWc@AQD\\XXHj@Xj@Lx@EDKAK_@Wg@WSOW]Ci@eAMc@IQEs@K]Ae@Q}@@y@Ce@G[BAyAFSFkAFm@J{@Dy@FWHo@NaCRi@LY?g@N{BB}@VqCXSYE?MBYT_@Hs@Ve@F]A]Hi@Be@Ho@TYGy@FWAcARmBJqA^MICQ?OMaBWgA?qAC[IcAOo@Gy@Fo@SqADk@MeAO{BIyAA{@I]e@yFOo@Eu@?yAMqA?u@YqB?s@GsAKgAAi@Mw@@[Gc@QkEKi@UyDIc@U_EGgCUuBAwAWeCAq@Mc@WsF"
-        }
-      },
-      {
-        "id": 21286941834,
-        "name": "Morning Run",
-        "type": "Run",
-        "distance": 4.34,
-        "moving_time": 2268,
-        "elapsed_time": 2428,
-        "elevation_gain": 423.0,
-        "average_pace": 8.71,
-        "start_date": "2026-12-09T14:50:16Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "uqpeFhlhjV@PDJEVHX?PBVLf@Ip@ER@VAF@HHJBPCtABl@Hd@NXDT?LGR@RBDZ^EPCh@ST?XAPB\\Nh@Dt@Gz@ZhCNpCG|@Kb@CP?RDbACj@EX?TH`@NNJ^HNRj@Zj@F`AHf@T`DCzCPjA@ZLZBPEn@BdATdB?VNl@?d@F~@ElALh@H`AAd@In@?x@Ph@Lh@LRLVFXBTChAOj@Qh@A^HhAc@VNr@h@~Aj@|BLlAJrAIrBETIFWBo@Ec@SUSo@y@e@e@c@{@YY]QM?gBpAa@d@e@rBCrALdBf@nCLnARn@F^VvELx@J`@R^pAfAZ^r@~APXDL?LCb@SdAUdB@H@?VwAFaANc@NGJA^M\\GL?XFVA`@HJ?FGToADm@FSJIXEDIDKL{AEmADSRI^IPOn@@NCRQ^c@\\s@^y@BUMu@Wi@[a@O[G}@G]Qc@EYB]VwANk@Ti@DSAq@Si@Ie@?MB_@Lc@LWV{@H[AEMWIa@k@wAUQKOIEWCi@JE?EO?q@[cECy@Ec@Kq@As@Ei@QkACkASuB[wGSuBGcBc@gFEgAMi@As@@c@U{CI}AIi@E{@M}AKqC]wEIcBKiAQaBIwBSqDQgCS_EKgASgD"
         }
       }
     ],
@@ -8014,25 +8014,25 @@
     "stats": {
       "running": {
         "ytd": {
-          "count": 206,
-          "distance": 1174.76,
-          "moving_time": 705124,
-          "elapsed_time": 796199,
-          "elevation_gain": 112725.0
+          "count": 207,
+          "distance": 1179.27,
+          "moving_time": 707493,
+          "elapsed_time": 798680,
+          "elevation_gain": 112929.0
         },
         "all_time": {
-          "count": 1340,
-          "distance": 7048.28,
-          "moving_time": 3890992,
-          "elapsed_time": 4392969,
-          "elevation_gain": 547375.0
+          "count": 1341,
+          "distance": 7052.8,
+          "moving_time": 3893361,
+          "elapsed_time": 4395450,
+          "elevation_gain": 547579.0
         },
         "recent": {
-          "count": 21,
-          "distance": 115.69,
-          "moving_time": 63881,
-          "elapsed_time": 70793,
-          "elevation_gain": 8865.0
+          "count": 22,
+          "distance": 120.2,
+          "moving_time": 66250,
+          "elapsed_time": 73274,
+          "elevation_gain": 9068.0
         }
       },
       "biking": {
