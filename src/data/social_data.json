@@ -1,8 +1,28 @@
 {
-  "last_updated": "2026-12-22T17:20:21.332033+00:00",
+  "last_updated": "2026-12-23T16:57:32.480191+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
+      {
+        "title": "Dune: Part Three",
+        "year": 2026,
+        "rating": 3.0,
+        "watched_date": "2026-12-22",
+        "is_rewatch": false,
+        "review": "<p>If I had a nickel for every time this year Zendaya played someone impersonating her own character to seduce the male lead, I\u2019d have two nickels. Which isn\u2019t a lot, but it\u2019s weird that it happened twice.</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+        "link": "https://letterboxd.com/ncteisen/film/dune-part-three/"
+      },
+      {
+        "title": "Club Kid",
+        "year": 2026,
+        "rating": 4.0,
+        "watched_date": "2026-12-21",
+        "is_rewatch": false,
+        "review": "<p>In the clerb we all fam</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d",
+        "link": "https://letterboxd.com/ncteisen/film/club-kid/"
+      },
       {
         "title": "Dune: Part Two",
         "year": 2024,
@@ -4246,6 +4266,26 @@
     ],
     "recent_reviews": [
       {
+        "title": "Dune: Part Three",
+        "year": 2026,
+        "rating": 3.0,
+        "watched_date": "2026-12-22",
+        "is_rewatch": false,
+        "review": "<p>If I had a nickel for every time this year Zendaya played someone impersonating her own character to seduce the male lead, I\u2019d have two nickels. Which isn\u2019t a lot, but it\u2019s weird that it happened twice.</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/0/5/7/4/6/1/1057461-dune-part-three-0-600-0-900-crop.jpg?v=f577c5b9e7",
+        "link": "https://letterboxd.com/ncteisen/film/dune-part-three/"
+      },
+      {
+        "title": "Club Kid",
+        "year": 2026,
+        "rating": 4.0,
+        "watched_date": "2026-12-21",
+        "is_rewatch": false,
+        "review": "<p>In the clerb we all fam</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/4/5/6/2/4/2/1456242-club-kid-0-600-0-900-crop.jpg?v=b2d52aad9d",
+        "link": "https://letterboxd.com/ncteisen/film/club-kid/"
+      },
+      {
         "title": "Dune: Part Two",
         "year": 2024,
         "rating": 4.0,
@@ -4304,31 +4344,11 @@
         "review": "<p>Atmospheric crime thrillers are my love language</p>",
         "image_url": "https://a.ltrbxd.com/resized/sm/upload/6d/6l/r3/e9/nu7XIa67cXc2t7frXCE5voXUJcN.jpg-0-600-0-900-crop.jpg?v=58a476ae28",
         "link": "https://letterboxd.com/ncteisen/film/drive-2011/"
-      },
-      {
-        "title": "Julie & Julia",
-        "year": 2009,
-        "rating": 3.0,
-        "watched_date": "2026-11-30",
-        "is_rewatch": false,
-        "review": "<p>Chris Messina is victimized by his wife cooking him dinner every night and eats like a fucking pig</p>",
-        "image_url": "https://a.ltrbxd.com/resized/sm/upload/ca/ge/3i/f3/4BFGuCcdV7y8mFYzBhgj00d3b1z-0-600-0-900-crop.jpg?v=49759c0e8a",
-        "link": "https://letterboxd.com/ncteisen/film/julie-julia/"
-      },
-      {
-        "title": "undertone",
-        "year": 2025,
-        "rating": 2.5,
-        "watched_date": "2026-11-30",
-        "is_rewatch": false,
-        "review": "<p>Spoopy</p>",
-        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/3/5/7/4/0/8/1357408-undertone-2025-1-0-600-0-900-crop.jpg?v=fc416b1596",
-        "link": "https://letterboxd.com/ncteisen/film/undertone-2025/"
       }
     ],
     "stats": {
-      "total_films": 424,
-      "films_this_year": 88
+      "total_films": 426,
+      "films_this_year": 90
     }
   },
   "goodreads": {
@@ -8048,11 +8068,11 @@
           "elevation_gain": 548438.0
         },
         "recent": {
-          "count": 21,
-          "distance": 114.92,
-          "moving_time": 63517,
-          "elapsed_time": 70557,
-          "elevation_gain": 9318.0
+          "count": 20,
+          "distance": 107.64,
+          "moving_time": 58500,
+          "elapsed_time": 65116,
+          "elevation_gain": 8241.0
         }
       },
       "biking": {
