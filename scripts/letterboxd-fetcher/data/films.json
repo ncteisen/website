@@ -1,5 +1,29 @@
 [
   {
+    "guid": "letterboxd-review-1652782709",
+    "title": "Elf",
+    "year": 2003,
+    "rating": 3.5,
+    "watched_date": "2026-12-24",
+    "is_rewatch": true,
+    "image_url": "https://a.ltrbxd.com/resized/sm/upload/na/qh/1q/84/lJqIgDqRr3nw3PiGu7ESCANCs9I-0-600-0-900-crop.jpg?v=fa8da1bae4",
+    "review": "<p>It\u2019s somewhere in my top ten christmas movies</p>",
+    "link": "https://letterboxd.com/ncteisen/film/elf/",
+    "pub_date": "Fri, 25 Dec 2026 19:53:58 +1300"
+  },
+  {
+    "guid": "letterboxd-review-1652774895",
+    "title": "Horrible Bosses",
+    "year": 2011,
+    "rating": 3.0,
+    "watched_date": "2026-12-23",
+    "is_rewatch": false,
+    "image_url": "https://a.ltrbxd.com/resized/sm/upload/zl/qm/x7/ds/2yrbGFgrzYFtkYoVzUQSf6tforZ-0-600-0-900-crop.jpg?v=dc7af06258",
+    "review": "<p>Two very looong, very slow honks</p>",
+    "link": "https://letterboxd.com/ncteisen/film/horrible-bosses/",
+    "pub_date": "Fri, 25 Dec 2026 19:49:12 +1300"
+  },
+  {
     "guid": "letterboxd-review-1647967940",
     "title": "Dune: Part Three",
     "year": 2026,

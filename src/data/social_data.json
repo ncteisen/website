@@ -1,8 +1,28 @@
 {
-  "last_updated": "2026-12-24T16:56:11.006113+00:00",
+  "last_updated": "2026-12-25T16:57:46.035869+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
+      {
+        "title": "Elf",
+        "year": 2003,
+        "rating": 3.5,
+        "watched_date": "2026-12-24",
+        "is_rewatch": true,
+        "review": "<p>It\u2019s somewhere in my top ten christmas movies</p>",
+        "image_url": "https://a.ltrbxd.com/resized/sm/upload/na/qh/1q/84/lJqIgDqRr3nw3PiGu7ESCANCs9I-0-600-0-900-crop.jpg?v=fa8da1bae4",
+        "link": "https://letterboxd.com/ncteisen/film/elf/"
+      },
+      {
+        "title": "Horrible Bosses",
+        "year": 2011,
+        "rating": 3.0,
+        "watched_date": "2026-12-23",
+        "is_rewatch": false,
+        "review": "<p>Two very looong, very slow honks</p>",
+        "image_url": "https://a.ltrbxd.com/resized/sm/upload/zl/qm/x7/ds/2yrbGFgrzYFtkYoVzUQSf6tforZ-0-600-0-900-crop.jpg?v=dc7af06258",
+        "link": "https://letterboxd.com/ncteisen/film/horrible-bosses/"
+      },
       {
         "title": "Dune: Part Three",
         "year": 2026,
@@ -4266,6 +4286,26 @@
     ],
     "recent_reviews": [
       {
+        "title": "Elf",
+        "year": 2003,
+        "rating": 3.5,
+        "watched_date": "2026-12-24",
+        "is_rewatch": true,
+        "review": "<p>It\u2019s somewhere in my top ten christmas movies</p>",
+        "image_url": "https://a.ltrbxd.com/resized/sm/upload/na/qh/1q/84/lJqIgDqRr3nw3PiGu7ESCANCs9I-0-600-0-900-crop.jpg?v=fa8da1bae4",
+        "link": "https://letterboxd.com/ncteisen/film/elf/"
+      },
+      {
+        "title": "Horrible Bosses",
+        "year": 2011,
+        "rating": 3.0,
+        "watched_date": "2026-12-23",
+        "is_rewatch": false,
+        "review": "<p>Two very looong, very slow honks</p>",
+        "image_url": "https://a.ltrbxd.com/resized/sm/upload/zl/qm/x7/ds/2yrbGFgrzYFtkYoVzUQSf6tforZ-0-600-0-900-crop.jpg?v=dc7af06258",
+        "link": "https://letterboxd.com/ncteisen/film/horrible-bosses/"
+      },
+      {
         "title": "Dune: Part Three",
         "year": 2026,
         "rating": 3.0,
@@ -4324,31 +4364,11 @@
         "review": "<p>Some fun, some plot holes, some cringe</p>",
         "image_url": "https://a.ltrbxd.com/resized/film-poster/9/9/2/9/6/2/992962-the-end-of-oak-street-0-600-0-900-crop.jpg?v=b06dbfb4c9",
         "link": "https://letterboxd.com/ncteisen/film/the-end-of-oak-street/"
-      },
-      {
-        "title": "The Mysterious Gaze of the Flamingo",
-        "year": 2025,
-        "rating": 3.5,
-        "watched_date": "2026-12-02",
-        "is_rewatch": false,
-        "review": "<p>A moody, meandering &amp; allegorical exploration of AIDs panic in Chile in the 80s. Some interesting directorial flair, some memorable visual shots.</p>",
-        "image_url": "https://a.ltrbxd.com/resized/film-poster/8/0/6/8/8/3/806883-the-mysterious-gaze-of-the-flamingo-0-600-0-900-crop.jpg?v=80b8a9edc9",
-        "link": "https://letterboxd.com/ncteisen/film/the-mysterious-gaze-of-the-flamingo/"
-      },
-      {
-        "title": "Drive",
-        "year": 2011,
-        "rating": 4.0,
-        "watched_date": "2026-12-02",
-        "is_rewatch": false,
-        "review": "<p>Atmospheric crime thrillers are my love language</p>",
-        "image_url": "https://a.ltrbxd.com/resized/sm/upload/6d/6l/r3/e9/nu7XIa67cXc2t7frXCE5voXUJcN.jpg-0-600-0-900-crop.jpg?v=58a476ae28",
-        "link": "https://letterboxd.com/ncteisen/film/drive-2011/"
       }
     ],
     "stats": {
-      "total_films": 426,
-      "films_this_year": 90
+      "total_films": 428,
+      "films_this_year": 92
     }
   },
   "goodreads": {
@@ -6095,6 +6115,21 @@
   "strava": {
     "all_activities": [
       {
+        "id": 21458948699,
+        "name": "Posing Pelicans",
+        "type": "Hike",
+        "distance": 3.76,
+        "moving_time": 4881,
+        "elapsed_time": 6172,
+        "elevation_gain": 236.0,
+        "average_pace": 21.61,
+        "start_date": "2026-12-24T20:06:29Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "akveF`~kjV@HKHAIKSg@s@OQ_@SY?[LOEKUQEIFIREDSAKBAj@C?OQY_AMMMCq@k@e@m@CKU_@IYKc@CAKBMJOTMZCd@SRLLHLJjBq@Ss@@c@S?@OBVLEh@?ZRvAf@pCP`CRfABZAv@Bp@Hd@j@tFNz@Ft@P`Af@~FFpA?bAFr@DP@`@Pv@?t@CRGNCRG\\IRi@x@o@t@KPA?Yd@KPCLe@bAW|@]|AO^Cx@B]KOW`@CLJJ@H?jADh@?JEBc@MC?CBIRK\\U~ACjB@pAERWf@g@l@GT}@j@u@v@oAbBa@p@Yh@G?OQa@OEGQGaAu@SU?GEPBCVLPRA@~@d@p@f@ZJ?DBQNKF@R|@s@~@YCL@HC@AIK@APBCAENCZK`@GJKBHh@FJNAZLLT@VJDFTCNKV?F_@FAHXPBHm@x@DLHJTCPSTe@PILHBRBDQ~@[pAKv@K\\?HIb@[fAMNSr@MN?HBFXTHAXIR[BiAZaBNgAJ_@f@iACi@Ka@C]Fa@JYpAaCn@_AFKXM^KVOJOt@gB^oAXk@n@i@XGb@EfAEd@DRRZ?`@Mf@c@p@kAVSVKxA_@l@WRBl@AbALz@Md@FTAZE@ICAGBJDR@^GXKb@u@BK?QOs@ASPaBTaAL]Fa@HuBOcBGIa@HW?e@OUOIAIDUIY@QBOFQ?KOGEOe@IgB?o@Ba@LaA@]QcAD{@T}BJk@Lg@FM^EROf@{@d@[Pa@D[Cc@g@}Cw@eEQy@Um@S_@Ko@YqABc@ZeAJQRG`@{BA[CEG?CBm@MQMOe@_@[MWKk@YoAO_@AKJo@B]II@GF??CG@AA?@"
+        }
+      },
+      {
         "id": 21447090777,
         "name": "Morning Run",
         "type": "Run",
@@ -7578,21 +7613,6 @@
         "map": {
           "summary_polyline": "mqxrIubrkA?O@C?T_@dBO`@Oj@S|ABRAxACd@@ZIjBAbASlBEz@@XAd@Gd@CnBGjAG^IxAEzA?\\GZKpBAf@E\\BVIz@?h@KbBGfBYzBKlCIxAMjAAdAI|@BHAHBNEPAfAe@tGArAG~@IPAT?f@@ZCrAMlA?NEN?\\Hd@?`@Dd@CfA@ZEZ@NEb@GLMLU@IDQbC]tA[`@cA|@ODUNM@y@d@YHw@h@YNa@^i@p@w@p@[j@o@hBIXURGPS`@Kd@Hv@APVz@Fv@JZFFZFN?NGTCD@PPBNFvAPr@Df@@f@AHBb@ATBd@Kr@U`@CR?h@Gt@Il@Aj@@NFHf@@ZFNELUHEh@GX?v@^NBHHDNT^FDDNHDf@e@b@MH?NDV@TFPAHCLMLSJY`@c@d@m@H@Pd@FFZa@`@]V?RKJAT?PDD?B@RGD@BAJMPi@NwADOLOn@QNWFCH?zBb@l@@TRRl@DFj@Nn@DFD@xBJ^Xf@Zv@`@r@\\jARd@DT^j@Dl@HTHFNBRGRSTMXEVILCRO\\u@Z}@P]DONQJGX]b@y@Pc@LSz@{BRcAAS_AEUMw@OWKkAQm@CYBIOK}@Og@GK]OWEI@k@MUCUKYAYQ_@IOA_@IQQ_@gA?G@CNKTST?FGZo@LM\\w@TSl@{@JWDOZk@J_@`@w@l@u@Zk@JGt@wANe@PWNc@JKNYHG@UESGIMCG?WLYC_@A]I]Ew@[[Se@KMGAAYGmAi@[EWOA@BlAChA@TCZExAG\\A\\G`@@LS|@EjABvACZWnAGx@BVFTA^J\\Df@?FGFSCGDCDIbBENG?MIK[Kk@Eu@GWMIc@Go@a@e@Q]KsASk@Qs@Kg@AGVIbADyAMq@Yq@EQSeAKwAa@}@Ww@MOg@aCMc@Y{@SSSo@KcACm@LyBHOTEJOHuADOBs@Am@OqADeCLaBDqADYPyBToEAk@Hw@FeA?_CDy@Kw@LwAPw@Da@?QGe@Ay@@KLa@DWDyBDYLaB?[F}@@m@Lq@FqBGeAL]D[@YAe@Lm@?QP{BDgBDy@Aq@Fy@P_ALiBB_ATyD@_AHcCTaAJO"
         }
-      },
-      {
-        "id": 19240167432,
-        "name": "Norway Day 6: Skogadalsb\u00f8en -> Turtagr\u00f8",
-        "type": "Run",
-        "distance": 10.48,
-        "moving_time": 14920,
-        "elapsed_time": 15178,
-        "elevation_gain": 2795.0,
-        "average_pace": 23.74,
-        "start_date": "2026-07-09T05:33:48Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "oocvJwf|o@?Yi@MgA}AqCg@_Ar@{A@sCl@{C`FqCbCgFx@oEdE_Cv@yEZaBv@qAS{DdCw@`B_Bn@o@|Bq@H{AiB}Aq@eAkBcAc@aCvAo@t@cCNoArBKbCcAh@OhBOCFfEsAvD@r@b@zBn@v@P~B@fCc@|ACfCv@tAZzBf@`AD~@b@r@RhDv@~Be@nCA`Fc@zCQ|E[vAAtDk@nAs@`G[zFQdF`@~CmA`J`@fBc@j@[rFNrAWpB]LShEc@x@}AdLqBlGg@hFWt@gA`Aw@jDHr@_@jEgCvIa@bCs@xBcALc@tBkDvIiAJUxFg@lCy@|PDrAeA~HYzG{@pJE~Hg@`Lc@`BDnBWjCRxDChEPp@s@vEH|BOr@_@lNg@`F?fFTrCYjCUAKt@w@WQz@SDWvBo@c@QvAeA_BY^KfA}@bBe@BO`@}BCmBpAa@COfDqApEuC~CiBhEk@d@[e@k@jAuAtAqAEc@kA]HsAmA_Bd@Cp@YWi@p@a@`A_AmA]@B`Bg@^@`Ci@Va@{Am@fBSvCaAl@_A[Oq@oBLc@hCy@`@G~Am@rAKtAm@h@Qn@e@dQWdAC|DRhCPl@|@p@LjAZb@t@bD_@\\Ln@Gr@a@dAm@bFFfBg@hDY|Gm@b@EvA[n@@lBe@zDGtDy@dACxCyA~IDdKWpAw@@_AnJo@lASxA^DDd@]fBLT_@fANv@Qz@TR]vBk@xBi@B[hAEvC{BfBq@NqB~LJvQ[fBO`E[pA?fBMb@Sw@SPy@tDPP?|Fh@rA^nI_@vBBnCYjAg@vAh@`DCnCWjAHv@YvAPfCm@jCWTSdBgBLsA|CUhBEzEk@lFa@zBNzBm@xAUlDIdE?fCX`@Id@j@RJj@~@x@n@nCpA[\\v@|AhAJrB|BlEv@rChAfAnBxDAd@w@CCbAfAfBx@hEp@tAhA`FMX{C{AWNTxCDjGu@`HiA`FSrI{ApNm@xCu@dA[xAMhBXzFOhEs@~Ks@xD`@pMsAzLZrJh@nGWpIb@~MAtTpA~OB`GTjJXlC[jL_@hCo@hBe@hHfAjMXdMr@jEBnQr@`HL`GlAtEfDxC^|@h@jFtElNx@|E?zAr@vB{@z@Ut@\\nBClAm@nARzAuAbBc@rBIzC{@HmAsCu@nCcDmAiA|CYQ"
-        }
       }
     ],
     "longest_run": {
@@ -7931,6 +7951,21 @@
     ],
     "recent_hikes": [
       {
+        "id": 21458948699,
+        "name": "Posing Pelicans",
+        "type": "Hike",
+        "distance": 3.76,
+        "moving_time": 4881,
+        "elapsed_time": 6172,
+        "elevation_gain": 236.0,
+        "average_pace": 21.61,
+        "start_date": "2026-12-24T20:06:29Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "akveF`~kjV@HKHAIKSg@s@OQ_@SY?[LOEKUQEIFIREDSAKBAj@C?OQY_AMMMCq@k@e@m@CKU_@IYKc@CAKBMJOTMZCd@SRLLHLJjBq@Ss@@c@S?@OBVLEh@?ZRvAf@pCP`CRfABZAv@Bp@Hd@j@tFNz@Ft@P`Af@~FFpA?bAFr@DP@`@Pv@?t@CRGNCRG\\IRi@x@o@t@KPA?Yd@KPCLe@bAW|@]|AO^Cx@B]KOW`@CLJJ@H?jADh@?JEBc@MC?CBIRK\\U~ACjB@pAERWf@g@l@GT}@j@u@v@oAbBa@p@Yh@G?OQa@OEGQGaAu@SU?GEPBCVLPRA@~@d@p@f@ZJ?DBQNKF@R|@s@~@YCL@HC@AIK@APBCAENCZK`@GJKBHh@FJNAZLLT@VJDFTCNKV?F_@FAHXPBHm@x@DLHJTCPSTe@PILHBRBDQ~@[pAKv@K\\?HIb@[fAMNSr@MN?HBFXTHAXIR[BiAZaBNgAJ_@f@iACi@Ka@C]Fa@JYpAaCn@_AFKXM^KVOJOt@gB^oAXk@n@i@XGb@EfAEd@DRRZ?`@Mf@c@p@kAVSVKxA_@l@WRBl@AbALz@Md@FTAZE@ICAGBJDR@^GXKb@u@BK?QOs@ASPaBTaAL]Fa@HuBOcBGIa@HW?e@OUOIAIDUIY@QBOFQ?KOGEOe@IgB?o@Ba@LaA@]QcAD{@T}BJk@Lg@FM^EROf@{@d@[Pa@D[Cc@g@}Cw@eEQy@Um@S_@Ko@YqABc@ZeAJQRG`@{BA[CEG?CBm@MQMOe@_@[MWKk@YoAO_@AKJo@B]II@GF??CG@AA?@"
+        }
+      },
+      {
         "id": 19657988734,
         "name": "Morning Bear",
         "type": "Hike",
@@ -8033,21 +8068,6 @@
         "commute": false,
         "map": {
           "summary_polyline": "obffFv|biVTMPWCBd@YCGNo@CYBO@_@EKUOKO@EKKKU@MA_@KO@[Jy@CODU?[Y}@DaA?}@Ek@CMOYGGQCCCO?UF[@c@HQ^KFOPWNc@DWKQ?MKB[KY?m@D]E_@JK?c@PYBSLYDQHs@DEI_@@[Nc@TWRI@IHGTETMNSJC^i@HUEGKC?COIKAE[IOAQMECECMDMAWIK?E@m@EG?MBYEOKQKEMS?QTs@JGJAJINAXWH?PQLYd@Q@G?]O_@AO@OEGD]Gq@BWTYVODO?[BQISAU@Q@KFI@Oa@k@@ILq@H]JMXMNLRAR[JCHIJWx@i@FSB]FGBMFACq@MSMCKUEo@Li@Dk@AYEM@_@F_@ASBOVq@FYd@qADK?KYOE??BACQEGGECE@EFDDCB?NGLDNGDML[IA@[OIA]e@EHIBCM?WKC[Xm@LWPSFOLGN?\\DNMz@Er@D\\ETGHC@D?FLVDNHR|@KTO@IDDXCD@@AH@f@Qj@EBIASMQ@CBu@?MD?BIFKCQ@@DCDK?EJa@\\AD}@d@IH?DQLCHECULM@IHI@OA?B[FGFGH?VIRDt@ETCD@JAHMZIJ?HIFWv@MTET?h@Rb@RXFFl@\\Zr@?N[d@Gb@?Fb@j@F\\CN]d@?HMVAJEHCVBDRf@BTVj@PPJTD?NPXLJNTLJNHXKZQJQZMJMn@Jz@FPXTBFHF?FFFDPAb@Yn@EVF`@JX@PALUZERC@BLJ`@b@v@NPXPl@TJ?NJn@EBEVMHCNAFIj@ITIAGx@`@HPDZ?JCLFd@Ud@EFELD`@Pd@Ar@@LAPGPBv@R`@j@h@JPLHZn@B^AJIPi@f@"
-        }
-      },
-      {
-        "id": 15769989698,
-        "name": "A thousand photos of Torii gates",
-        "type": "Hike",
-        "distance": 3.29,
-        "moving_time": 4600,
-        "elapsed_time": 5165,
-        "elevation_gain": 709.0,
-        "average_pace": 23.3,
-        "start_date": "2025-09-10T22:48:02Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "}sltEe~t{XLEb@o@TMLQE}AGa@BICQAUDWCK@YFKLE@IAEBC@MZQ@ECM@?GBDIAUNIBWHEMABKJEAOFMBBG@B?@DF?HMGABMIIh@@AOBCLBZe@?IFICIA_@GAEFK@GCWAMDOAADYA@@G@CFAEIGDACEk@Am@YY?EEDEGWUWDIBMCODOIm@{@k@FNeAIIUS]`@KDGTGBq@YGMIb@EVFAWGI@QICBEf@FHC@K?AHIKK@MWU@ECMGKTAKOf@FACRAAATBJEy@s@J@O?yAWLKGJe@AKA[U?@IDICFA]Gm@?YOXZC@EC@GXBFFOWNPCL_@GJGSD{@?KJHD_@JDC_@CGI_@OYSSEAELFJTLNA@JVBACAGBDB?GV?NE@KCG@?IO@EEGFICAEKAM@GEKAQEGDICCLGPBEGHK@IBAIICOLKN[Bc@?IGS?IDAW]@IGS@GLS`@ODEF?BC@k@FGDOJICKPA@B@?RWRHJ?JEQK?M@EB?CA@ITEJ@RSJE\\E\\K@CJAd@OF@HITI?AD@N]@GAADEJOFYRSRCBIVGFQ\\WAEFI@CRQNE@k@CEB[BE?MOe@@ECY@c@DS?EFQRIDEAELMCQGO@EHKDUCc@G]@[COEGCMK@CK?@B?BHE@IE@GFCJ@?SFKNCBGAGDMDC?OCSUG@IDGC@GKIIA@@CACD??CS@s@MABCKa@MALBB?B]?SFCDQDB@KBAFOAH@?DEB?DOBAL[LEFu@RQCg@HEHAEDGA?AD?JADDv@OACGLFF?AGFAFB_@EPNIHAFIAMFPDHEU?QEDF?ID@YMBXKHKEABAAGGOEC@EC?GKISDECUBk@VKLI`@EFI?A@@ZM?GH?LOJSBCNGKGFWAWLe@?]RAPC@EED@BEAQBIB@@GB?AGD?HJWEDEM@e@^UISFKHU@IVWGABEBWFGJANIFCFONAf@IP?NFB?LFBCBEA?PO`@UTIAGJKFKJ[DMPMLIBCNINANQXKDAD@FCDODEXUBMHEDM\\MLGBADQH?JEL@PAPQLKPANGDCLEBFJCBCH@ZABGDCXGTED]BGPSVGNAn@GFEn@FVCTLT?NIRCZCDKHM^@\\UfAQ^Y~ACFGFG`@ATCFGH?TCB?JALBDbAd@BB?REp@YxAIt@KrA@NDPDbAE^IvDS^IDSEm@a@@BIB[@AEs@CMDo@@E`@CfCM?@FBSAYJJ@v@BVCPAp@?fCCt@CL"
         }
       }
     ],

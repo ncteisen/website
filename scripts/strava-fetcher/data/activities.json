@@ -1,5 +1,23 @@
 [
   {
+    "id": 21458948699,
+    "name": "Posing Pelicans",
+    "type": "Hike",
+    "sport_type": "Hike",
+    "start_date": "2026-12-24T20:06:29Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "akveF`~kjV@HKHAIKSg@s@OQ_@SY?[LOEKUQEIFIREDSAKBAj@C?OQY_AMMMCq@k@e@m@CKU_@IYKc@CAKBMJOTMZCd@SRLLHLJjBq@Ss@@c@S?@OBVLEh@?ZRvAf@pCP`CRfABZAv@Bp@Hd@j@tFNz@Ft@P`Af@~FFpA?bAFr@DP@`@Pv@?t@CRGNCRG\\IRi@x@o@t@KPA?Yd@KPCLe@bAW|@]|AO^Cx@B]KOW`@CLJJ@H?jADh@?JEBc@MC?CBIRK\\U~ACjB@pAERWf@g@l@GT}@j@u@v@oAbBa@p@Yh@G?OQa@OEGQGaAu@SU?GEPBCVLPRA@~@d@p@f@ZJ?DBQNKF@R|@s@~@YCL@HC@AIK@APBCAENCZK`@GJKBHh@FJNAZLLT@VJDFTCNKV?F_@FAHXPBHm@x@DLHJTCPSTe@PILHBRBDQ~@[pAKv@K\\?HIb@[fAMNSr@MN?HBFXTHAXIR[BiAZaBNgAJ_@f@iACi@Ka@C]Fa@JYpAaCn@_AFKXM^KVOJOt@gB^oAXk@n@i@XGb@EfAEd@DRRZ?`@Mf@c@p@kAVSVKxA_@l@WRBl@AbALz@Md@FTAZE@ICAGBJDR@^GXKb@u@BK?QOs@ASPaBTaAL]Fa@HuBOcBGIa@HW?e@OUOIAIDUIY@QBOFQ?KOGEOe@IgB?o@Ba@LaA@]QcAD{@T}BJk@Lg@FM^EROf@{@d@[Pa@D[Cc@g@}Cw@eEQy@Um@S_@Ko@YqABc@ZeAJQRG`@{BA[CEG?CBm@MQMOe@_@[MWKk@YoAO_@AKJo@B]II@GF??CG@AA?@"
+    },
+    "distance": 6055.5,
+    "moving_time": 4881,
+    "elapsed_time": 6172,
+    "total_elevation_gain": 72.0,
+    "average_speed": 1.241
+  },
+  {
     "id": 21447090777,
     "name": "Morning Run",
     "type": "Run",
