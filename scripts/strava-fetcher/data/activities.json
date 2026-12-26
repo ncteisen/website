@@ -1,5 +1,41 @@
 [
   {
+    "id": 21468160725,
+    "name": "Afternoon Hike",
+    "type": "Hike",
+    "sport_type": "Hike",
+    "start_date": "2026-12-25T23:21:42Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "yrdjFr_wmVDNE@KIWAYOMCUDy@Gg@FWHU@Sk@?Mb@QJG?EFDQ@GADK?@]ZCKAF@FBADKNE?YAEMAS`@@IFCDPG`@AACFDDACBCAIMZKDCFAb@@\\JLNDGHCHEH]PGVAVBDKPC?EVcANSI?BGFOCIBGCOLIPa@COBGACI@OEE@CWi@YBo@CYJe@DIJCAMBCCMAIE[PIJE?QUOVOb@QPMCK@YPO@EFDLAP[bADLD\\EPBFANWf@Bd@EN@@SZ?FEFBb@?V[`ASZMBKHINYNO?OGE@S?G@MPJY@KNIJk@RKLQBq@GOJQ?[Jq@?[FQAULWPIBE?]GGBCYMMDICW?SHMSSQCIICKRODg@KAGOGOBOHKAIB]ZQWSMQOMHCAAUKSG?KCGJQBWTMDMAEE?GC@CAKMAI[[c@IQB[K]GSQe@SO?KFMVUIKGAQQYI_@F}@JSBe@?GMSOIC?KJm@GEKMIMWQESB]d@_@GWTGNSOK@s@KQQCK?UEKKKWIQ?]Ga@UOMESAWBMIYAAEBKEGUBMKg@KSDKCGCCMAWOKGAIEGSKG@ECGOUKOAKGGAW]I?EI?EDBBBC@BBA?ADAAD?\\PHHXFJEJBVh@VJDA?PBBFATM@DXP@BA\\D`@ANB\\TTFNDVJPD`@D@F?@DPPd@DV?TBHNFRE`@FHRBDNJ?DCj@GJIFAr@GR]T?HDN@HHNBPHJJLIF?l@ZAR@HOn@Eb@B^BDF@Vh@HDDNNFNMN?FEPDRRXHJ@PCFI`ATLCHPCVRHBBVEVOJI\\LVGHBNOd@If@FDCLB\\GTIVAVGDNNJ^GPBb@AJERBLHZANCLDPGRDHFH@T@JI@GHEb@@LCRU@GXYZEPUn@Mb@JPG@GHDN?ZCBC^JXVDHJEDDJRNBL?CA?GFKVCR?LGXEPFRKJAFMJ?FIFC@ODAAIHc@@q@LKHCBEL?XQDMLABKpAUJITCVHn@Id@?XDVH`@KHR"
+    },
+    "distance": 4529.8,
+    "moving_time": 3423,
+    "elapsed_time": 3791,
+    "total_elevation_gain": 66.0,
+    "average_speed": 1.323
+  },
+  {
+    "id": 21465962611,
+    "name": "Morning Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-25T17:57:00Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "kqpeF|khjVB^FRBZ@h@FNDh@Ch@N~AEdAHPHx@ADOPAXd@~G?TDhAEhADh@Nh@BTH|BGnAUv@H~@@ZGjAFj@x@dBBRLRFR\\vFN|@Gx@?`@NpBNh@BXEtA@v@PvALf@Jr@@b@CZBl@TnB?`@Eh@I^?VTvAVt@Nn@Dp@KbAUh@GX?`@F|@MwA?S\\_ADSHiAGc@GY_@cAU_AA[LkBA]Oy@C{BEi@YyA?WIe@Ei@B{BCQSe@Iw@Kc@?_@B]AYBWAaACm@Ik@IcBEi@Oc@Gg@IS_@[GKUg@E[JkAC{AL_@Hm@@kACQ@s@KiAK]Eg@CaAD[C{AQ{BAe@Gk@Aa@BWNUDQOgBM{@?a@GaAIi@CmAQcB"
+    },
+    "distance": 4836.0,
+    "moving_time": 1589,
+    "elapsed_time": 1694,
+    "total_elevation_gain": 49.0,
+    "average_speed": 3.043
+  },
+  {
     "id": 21458948699,
     "name": "Posing Pelicans",
     "type": "Hike",
