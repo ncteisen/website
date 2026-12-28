@@ -1,5 +1,41 @@
 [
   {
+    "id": 21499481269,
+    "name": "Morning Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-28T16:20:03Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "kqpeFxkhjVJv@CXD\\HX@TGbBJj@@PGr@?`@Jd@Bb@Pf@JfABLDpAHh@Bf@H\\a@^?\\En@PhCVjAFzA?f@CVQz@EX@XFl@AjBVz@Zd@FXP\\H`@HhAAd@L`ALpBCt@Ed@Cp@?BNRBr@Pp@Eb@FfBJj@B`@FTNbA@~@HZCn@D`AFf@?\\GZGfA@NLn@d@tARfACp@Gf@CLWl@CJBd@RvAOj@BJVp@VnARl@Fb@TdCAtAKt@EHQFi@?WEOGWYg@c@U_@SSe@cAW[a@OU@YF]Z[NURSXMHKb@GHEJEZAVGX@j@EPJdAFXFz@^pBBZV`BTtBFbBRlALb@Zd@v@f@\\VRVLT\\`AX^HZAZ]vASzAYxAKn@Qr@QjAM^Ir@OhCCp@BbABrADt@BjBFjAAl@DVL@@AI_@KuD?_@Bk@Cm@AeCBwAF_AF[LoAZkBDi@p@mDP_BH]Fg@r@eHXeEd@qE?c@VsD@g@Aa@AkBFw@?qAQgBe@eCg@aBKeANMBSOwAFUZy@De@?[Im@}@iD@s@Fm@@o@Iq@Am@Fm@E{@Sy@YoB@mCA_@Qo@S{A?{@Hu@O_COgAC{@K{@e@mA_@m@[kA?WHe@?MOwAZ{A?c@Bg@CuAY{CDQBc@GwAc@}FGwAIa@Du@Cg@Km@B[Ek@@ILYGo@Ki@@SEs@"
+    },
+    "distance": 7666.6,
+    "moving_time": 2449,
+    "elapsed_time": 2606,
+    "total_elevation_gain": 66.0,
+    "average_speed": 3.131
+  },
+  {
+    "id": 21490273723,
+    "name": "Morning Hike",
+    "type": "Hike",
+    "sport_type": "Hike",
+    "start_date": "2026-12-27T17:56:53Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "{sviFhfrnVJe@Pe@`@{@^iA^_AXc@@OE]C[BW?g@P{@@YG[M}@y@aAKUMk@E_@Au@]{BAi@Sa@QgAMY?}@C_@Bi@O]Ge@@IDGNLH@NURNF?Ac@IU?C@?J?AB@@E?BAB?RJ^BHBZCPEPMH?HJr@FVNPFPEHM@@JKPETO`@g@VULO\\m@DSEMVYNULGHMH_@B]]gAMk@[_Aa@_@MWSUUJQLGEV{CCYW[MA?@BASNOD]KI?_@O[[MQo@_Be@u@IUIM[w@g@aAc@oAUe@m@eCOwAAs@Ie@Ma@Mo@Eu@@]KK[GS]KEUCKGGQ@MLQPABDD?A@BFEBs@GICIMQ_@Gc@?i@Ei@CCE@YRCAKa@Gg@GOEGc@[OOUQSq@SK_@CODi@AK@ORG^CHEBO@SKk@_@cAUGGG?U]IEg@OUMYBeAnBOPWNSB?BEAABCA@UOZc@h@GLGf@?RDj@@v@Gd@WtAQb@U`@s@p@q@Z[D]@o@Ca@Ec@GG?MLQZc@`@SVeAl@_@LMHYJk@FcAG]@iAVMDQNSC[FWLOX]`@a@REDAJMH}AZ}@Ec@Ig@CQHUPk@`Ao@rBOXCPWp@CN@r@Jf@l@rB\\dB^bAPz@Bf@Gv@@r@H^J`BV~A@l@Fx@d@bBP\\Tv@HdALv@@d@AFB\\F`@ZhAN|@?\\NxALl@LVbBlB|@jBPl@VzAV^HZr@~@l@dAZb@HB`@b@|@jCHNPN?TGXA?DCJ_@FCJBPH|@V\\Rb@Nd@Rb@JLAx@PRJNR\\~@PVRHj@d@b@RRR^TfA`@TTh@v@ZRj@Nd@HALGFB?EQWsACQ@_BDMBk@Jg@HS\\c@^u@Dk@GuADUJ?JEX]NGPOD@NJNHJADG@WDELCJ@Nd@Pz@?RDFHt@H`AJLL@HAr@k@PU?KTu@Fk@Pm@HKBc@?YNU`@SvBoA\\Oj@_@tAs@pCmBb@m@VKNTF^A\\C@DHBTOTI^E@y@rBWd@Wl@IVALGN?BH@FA"
+    },
+    "distance": 6889.3,
+    "moving_time": 5845,
+    "elapsed_time": 7668,
+    "total_elevation_gain": 307.0,
+    "average_speed": 1.179
+  },
+  {
     "id": 21468160725,
     "name": "Afternoon Hike",
     "type": "Hike",

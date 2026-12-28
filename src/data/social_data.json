@@ -1,8 +1,18 @@
 {
-  "last_updated": "2026-12-27T16:45:13.485803+00:00",
+  "last_updated": "2026-12-28T20:28:36.434306+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
+      {
+        "title": "Possible Love",
+        "year": 2026,
+        "rating": 3.0,
+        "watched_date": "2026-12-27",
+        "is_rewatch": false,
+        "review": "<p>Quick thoughts<br/>- I generally like a slow burn but even I have my limits<br/>- Boy, rapid industrialization sure did a number on class relations in South Korea<br/>- Too literal and unidimensional<br/>- I find myself craving a bottle of soju</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc",
+        "link": "https://letterboxd.com/ncteisen/film/possible-love/"
+      },
       {
         "title": "Elf",
         "year": 2003,
@@ -4286,6 +4296,16 @@
     ],
     "recent_reviews": [
       {
+        "title": "Possible Love",
+        "year": 2026,
+        "rating": 3.0,
+        "watched_date": "2026-12-27",
+        "is_rewatch": false,
+        "review": "<p>Quick thoughts<br/>- I generally like a slow burn but even I have my limits<br/>- Boy, rapid industrialization sure did a number on class relations in South Korea<br/>- Too literal and unidimensional<br/>- I find myself craving a bottle of soju</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/3/6/0/3/7/2/1360372-possible-love-0-600-0-900-crop.jpg?v=74d3cd22dc",
+        "link": "https://letterboxd.com/ncteisen/film/possible-love/"
+      },
+      {
         "title": "Elf",
         "year": 2003,
         "rating": 3.5,
@@ -4354,21 +4374,11 @@
         "review": "<p>\ud83e\udeb3\ud83d\udcb8\ud83e\udeb3\ud83d\udcb8</p>",
         "image_url": "https://a.ltrbxd.com/resized/film-poster/5/1/6/1/4/51614-borat-cultural-learnings-of-america-for-make-benefit-glori-0-600-0-900-crop.jpg?v=17316654a2",
         "link": "https://letterboxd.com/ncteisen/film/borat-cultural-learnings-of-america-for-make-benefit-glorious-nation-of-kazakhstan/"
-      },
-      {
-        "title": "The End of Oak Street",
-        "year": 2026,
-        "rating": 3.0,
-        "watched_date": "2026-12-04",
-        "is_rewatch": false,
-        "review": "<p>Some fun, some plot holes, some cringe</p>",
-        "image_url": "https://a.ltrbxd.com/resized/film-poster/9/9/2/9/6/2/992962-the-end-of-oak-street-0-600-0-900-crop.jpg?v=b06dbfb4c9",
-        "link": "https://letterboxd.com/ncteisen/film/the-end-of-oak-street/"
       }
     ],
     "stats": {
-      "total_films": 428,
-      "films_this_year": 92
+      "total_films": 429,
+      "films_this_year": 93
     }
   },
   "goodreads": {
@@ -6115,6 +6125,36 @@
   "strava": {
     "all_activities": [
       {
+        "id": 21499481269,
+        "name": "Morning Run",
+        "type": "Run",
+        "distance": 4.76,
+        "moving_time": 2449,
+        "elapsed_time": 2606,
+        "elevation_gain": 217.0,
+        "average_pace": 8.57,
+        "start_date": "2026-12-28T16:20:03Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "kqpeFxkhjVJv@CXD\\HX@TGbBJj@@PGr@?`@Jd@Bb@Pf@JfABLDpAHh@Bf@H\\a@^?\\En@PhCVjAFzA?f@CVQz@EX@XFl@AjBVz@Zd@FXP\\H`@HhAAd@L`ALpBCt@Ed@Cp@?BNRBr@Pp@Eb@FfBJj@B`@FTNbA@~@HZCn@D`AFf@?\\GZGfA@NLn@d@tARfACp@Gf@CLWl@CJBd@RvAOj@BJVp@VnARl@Fb@TdCAtAKt@EHQFi@?WEOGWYg@c@U_@SSe@cAW[a@OU@YF]Z[NURSXMHKb@GHEJEZAVGX@j@EPJdAFXFz@^pBBZV`BTtBFbBRlALb@Zd@v@f@\\VRVLT\\`AX^HZAZ]vASzAYxAKn@Qr@QjAM^Ir@OhCCp@BbABrADt@BjBFjAAl@DVL@@AI_@KuD?_@Bk@Cm@AeCBwAF_AF[LoAZkBDi@p@mDP_BH]Fg@r@eHXeEd@qE?c@VsD@g@Aa@AkBFw@?qAQgBe@eCg@aBKeANMBSOwAFUZy@De@?[Im@}@iD@s@Fm@@o@Iq@Am@Fm@E{@Sy@YoB@mCA_@Qo@S{A?{@Hu@O_COgAC{@K{@e@mA_@m@[kA?WHe@?MOwAZ{A?c@Bg@CuAY{CDQBc@GwAc@}FGwAIa@Du@Cg@Km@B[Ek@@ILYGo@Ki@@SEs@"
+        }
+      },
+      {
+        "id": 21490273723,
+        "name": "Morning Hike",
+        "type": "Hike",
+        "distance": 4.28,
+        "moving_time": 5845,
+        "elapsed_time": 7668,
+        "elevation_gain": 1007.0,
+        "average_pace": 22.75,
+        "start_date": "2026-12-27T17:56:53Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "{sviFhfrnVJe@Pe@`@{@^iA^_AXc@@OE]C[BW?g@P{@@YG[M}@y@aAKUMk@E_@Au@]{BAi@Sa@QgAMY?}@C_@Bi@O]Ge@@IDGNLH@NURNF?Ac@IU?C@?J?AB@@E?BAB?RJ^BHBZCPEPMH?HJr@FVNPFPEHM@@JKPETO`@g@VULO\\m@DSEMVYNULGHMH_@B]]gAMk@[_Aa@_@MWSUUJQLGEV{CCYW[MA?@BASNOD]KI?_@O[[MQo@_Be@u@IUIM[w@g@aAc@oAUe@m@eCOwAAs@Ie@Ma@Mo@Eu@@]KK[GS]KEUCKGGQ@MLQPABDD?A@BFEBs@GICIMQ_@Gc@?i@Ei@CCE@YRCAKa@Gg@GOEGc@[OOUQSq@SK_@CODi@AK@ORG^CHEBO@SKk@_@cAUGGG?U]IEg@OUMYBeAnBOPWNSB?BEAABCA@UOZc@h@GLGf@?RDj@@v@Gd@WtAQb@U`@s@p@q@Z[D]@o@Ca@Ec@GG?MLQZc@`@SVeAl@_@LMHYJk@FcAG]@iAVMDQNSC[FWLOX]`@a@REDAJMH}AZ}@Ec@Ig@CQHUPk@`Ao@rBOXCPWp@CN@r@Jf@l@rB\\dB^bAPz@Bf@Gv@@r@H^J`BV~A@l@Fx@d@bBP\\Tv@HdALv@@d@AFB\\F`@ZhAN|@?\\NxALl@LVbBlB|@jBPl@VzAV^HZr@~@l@dAZb@HB`@b@|@jCHNPN?TGXA?DCJ_@FCJBPH|@V\\Rb@Nd@Rb@JLAx@PRJNR\\~@PVRHj@d@b@RRR^TfA`@TTh@v@ZRj@Nd@HALGFB?EQWsACQ@_BDMBk@Jg@HS\\c@^u@Dk@GuADUJ?JEX]NGPOD@NJNHJADG@WDELCJ@Nd@Pz@?RDFHt@H`AJLL@HAr@k@PU?KTu@Fk@Pm@HKBc@?YNU`@SvBoA\\Oj@_@tAs@pCmBb@m@VKNTF^A\\C@DHBTOTI^E@y@rBWd@Wl@IVALGN?BH@FA"
+        }
+      },
+      {
         "id": 21468160725,
         "name": "Afternoon Hike",
         "type": "Hike",
@@ -7583,36 +7623,6 @@
         "map": {
           "summary_polyline": "_rpeFhlhjVZjB?PBTFPIj@Fr@Jb@B~@CT?LH`AJ\\LfA@`@BLHfADjANjAa@F?d@Gb@?TDd@Nh@F\\BlBFv@AXS|A?XDZ@XKtAJb@t@`BRj@Fb@JzAPnBFzACrBJZDx@L^@VEXBb@?~@TlBTrABn@AR@n@PdB?VIjA?d@Jt@Px@Vt@Lr@?TE`AGTQ^I`@LnARhAGT?`@b@fBP`AD`@LhBBfAGx@@bA[nGW|CE`AQrAo@lIQtASvA]`B{@fFe@`CUjBGzA?h@HvDBpCFtBJv@Dr@XpAPd@\\p@JJj@z@rCfFd@jAVfADd@Av@EZc@rB]vAGf@@n@PbAI`C?f@O~@Ab@Hl@TdAB\\VxAAb@F@DFJl@HNB@HDP@LF^`@^Fr@Cb@MXCx@LVIl@Ip@Cb@DXJ`@@|@MP?j@SLKDKKWMEU?OIEKASDqAh@{AVaB@k@Hq@?e@HmAKw@?YVsA@SCq@IWQQ]McC[i@MiA{@q@u@Yc@g@iAMOMIICI@IDGRVhBJtAJzBJt@HlA?\\Kt@]rAm@`AUf@UrBGp@CJIFWLS@cAMYMWYEKWmA@q@VeBHgBCe@Qq@lA{FLmA@[CWKi@[kAaAyBmAuBgAaB{@eB]aAQcBCwB?aFCkBFaCXeDVwBj@{CVwAB]\\cBLaA\\iFp@sHDw@PoBNmCCgA?gADsA?sAIqAM{@Mi@Mw@cAiDRKDI@UKkADUTg@FYDo@A[Kg@Yw@SaA"
         }
-      },
-      {
-        "id": 19381468570,
-        "name": "Morning Ride",
-        "type": "Ride",
-        "distance": 20.58,
-        "moving_time": 5819,
-        "elapsed_time": 5967,
-        "elevation_gain": 1785.0,
-        "average_pace": 4.71,
-        "start_date": "2026-07-19T17:44:29Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "gwpeFjohjVrB~WhBl[hCl^AvCh@rF`F`PDr@SbEa@TkAIgAgAwA{Bw@[a@DyAtAe@z@WvBJzCn@jEIRyBgBkAOcw@lCcBGaPf@aR|@SCeA}Ce@M[e@k@Ye@{@cAcA{Au@U]_@wBe@i@o@Om@JaAbAyB`Au@p@u@rCQvAi@n@yEw@q@^a@|A_@PSQIcAo@{Bo@i@Ws@w@e@s@hAkBrEQ@mCiBm@CaFhKaHfGo@\\kBdBg@rFRvAU|CTrCZ`@xAIv@t@`BLNZIvD}@vDTxAMf@c@d@uAVgH@{CjAo@|Aw@f@iCSkALs@`@_@j@gAnEkBrEn@pF~@bDd@Vb@lA~AvAhBr@~F^~GvD`C~BlCbAvCnBnCXlFnBpDy@b@BtA|BtEdBlAtB`@TlG@vCnA~C\\vRxEdD`CtArD\\fEVlS_@~BHvBh@|AzB^dAhA|@rDCdBmBlEh@nEdB|Cd@xC@xDmBpJOlC\\`DxAvBFd@g@hBwAxBIv@pBhEXvBDnCOlCSt@b@XtBQ`AnBh@f@F`CPv@YxDzBhIlBlDJpD^dA~@t@p@LvAi@XPl@jA|@NREb@cATIb@Gb@j@b@DpBa@d@_@@c@`AIfAfCXlFVl@h@b@l@?pBkApGmHhDaAjF[tJDlPiA|PiBjEGdKFx@m@|BCfa@mCbdCmP~DBHmMEaHN_En@iEdE{LhAkJ@}Cc@}OGkKQeDiB}jASy_@OqFBsDYiDKeLLk@S}@OiF?gARw@QgGkBEe@[A_BMoBw@sA_ACgGjAoF\\uBc@gBgAUcAmAgV_@cCc@mAcE}IiHyEcBmBgEoG_BmCqBmHaAQQqBiAqBe@ZO`ABxASx@}@|@u@xA_@RWp@aB|Ad@VE^{@QRx@AVSCCXNjBRPFbAJFeAl@C|@Q^UTAg@UpAe@^@UOBMv@Mq@CuACh@M@Ua@YHm@SsBv@H^k@~BKjBF`Dg@hCH|BTCGe@\\p@yApCBt@H`@VTt@K~@w@Bc@`@c@l@B\\_@HWWAe@ZYE\\o@tCwBdC^^^CJu@nA_AlAo@Dq@nAsAnAaAFqAx@SXh@AAHkAn@oBnBqGjIuApAeCv@mHq@s{@lC}CPUVmAUS]mAaHAoDKm@aDsHwBqCYoCJsAiBaFXqAQwBS_G}@m@Y}@g@q@eA@KWyBw^{@cKsGycA"
-        }
-      },
-      {
-        "id": 19337031286,
-        "name": "Back to your regularly scheduled programming",
-        "type": "Run",
-        "distance": 4.59,
-        "moving_time": 2485,
-        "elapsed_time": 2551,
-        "elevation_gain": 210.0,
-        "average_pace": 9.03,
-        "start_date": "2026-07-16T13:07:12Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "_qpeFpkhjVB\\AVL\\?XIZ@|@Ef@BFDDBJJrB@NFNDZGN?XR|AAf@FZ?RLnARj@BXAJUVCHBj@ERAZDZGNLd@Lx@CJBl@JXAd@GVIdAGNALARD^KxA@THb@v@hBT|@l@vGFrAGh@?t@JTDh@Pl@?LEj@F|BZnAB`@Jd@Dn@C|@@`@N|AGh@BRCTAp@P~@f@zA?VJVGv@Ml@Yz@AZFbA?BYPJTNn@\\~@l@hCNhB@`@AtAIn@OZGBS?a@E]O_AqAi@i@MUo@w@WOSCI@YPON[HMPa@XIJSf@WxAGbAHtB\\~BRfAZfCRrCNtAPr@TZfA|@\\\\j@vAZj@DVAb@c@lCMd@Gn@K`@QlAe@`CIz@MzB?N@DD@FCBKFeACWDs@JoAXsBz@kEHWDi@Ha@FSBCb@KL?b@I\\?NBPC`@JPIBMC[Ni@J}@HK^KDKCq@He@D}ABKHIPEb@GLKj@BXGl@s@h@eAHWF]Gi@So@c@m@KWGaA[iAA[T}ARq@f@iAx@kAF[BeAKeAOSMYCI@OO_@GWc@sAQQMGWWI?q@FC?EKYsEe@oEKcAAq@Ic@IeAGuASgCWsFKsAAa@YiE[aDCi@BoAOaAMmCOyAA_@Ku@QuDEi@EuAWyCIuBOyA_@wFGe@IqBMwAEqAc@kFCk@"
-        }
       }
     ],
     "longest_run": {
@@ -7706,6 +7716,21 @@
       }
     },
     "recent_runs": [
+      {
+        "id": 21499481269,
+        "name": "Morning Run",
+        "type": "Run",
+        "distance": 4.76,
+        "moving_time": 2449,
+        "elapsed_time": 2606,
+        "elevation_gain": 217.0,
+        "average_pace": 8.57,
+        "start_date": "2026-12-28T16:20:03Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "kqpeFxkhjVJv@CXD\\HX@TGbBJj@@PGr@?`@Jd@Bb@Pf@JfABLDpAHh@Bf@H\\a@^?\\En@PhCVjAFzA?f@CVQz@EX@XFl@AjBVz@Zd@FXP\\H`@HhAAd@L`ALpBCt@Ed@Cp@?BNRBr@Pp@Eb@FfBJj@B`@FTNbA@~@HZCn@D`AFf@?\\GZGfA@NLn@d@tARfACp@Gf@CLWl@CJBd@RvAOj@BJVp@VnARl@Fb@TdCAtAKt@EHQFi@?WEOGWYg@c@U_@SSe@cAW[a@OU@YF]Z[NURSXMHKb@GHEJEZAVGX@j@EPJdAFXFz@^pBBZV`BTtBFbBRlALb@Zd@v@f@\\VRVLT\\`AX^HZAZ]vASzAYxAKn@Qr@QjAM^Ir@OhCCp@BbABrADt@BjBFjAAl@DVL@@AI_@KuD?_@Bk@Cm@AeCBwAF_AF[LoAZkBDi@p@mDP_BH]Fg@r@eHXeEd@qE?c@VsD@g@Aa@AkBFw@?qAQgBe@eCg@aBKeANMBSOwAFUZy@De@?[Im@}@iD@s@Fm@@o@Iq@Am@Fm@E{@Sy@YoB@mCA_@Qo@S{A?{@Hu@O_COgAC{@K{@e@mA_@m@[kA?WHe@?MOwAZ{A?c@Bg@CuAY{CDQBc@GwAc@}FGwAIa@Du@Cg@Km@B[Ek@@ILYGo@Ki@@SEs@"
+        }
+      },
       {
         "id": 21465962611,
         "name": "Morning Run",
@@ -7809,21 +7834,6 @@
         "commute": false,
         "map": {
           "summary_polyline": "mrpeFplhjVBPJVNn@BZ?b@F`@?NBLFJBRCT@VCV@LI^Bf@HL?^JPHn@?f@Fr@FfCFlADLMfADZ@ZThAL|B@lA_@tADb@@r@C`@?j@HXXd@H^T\\Rl@Fz@Hf@hBpb@GN?DLr@Rt@Vj@^|A?ZEb@Of@KNI\\ATHhA?Bc@RLn@JNVv@n@nCPlADt@R^B`@GvAIh@WxDCdAUbBUjCG^iA|MKr@K^KbAUfAOdAa@vB]`BShAC`@KdBC`BHfGJxA?t@NfBFh@Pr@PTLd@N\\nCrEjAfCZr@TpADr@ARs@rDW`B?d@Jx@Bf@ApBAZCH@JIXEn@Bt@Pt@Jv@Nj@Fr@`@dBFBT@PLJRLJ^Dh@?~@UV?VJN@d@OVMZEn@BVBXLf@DNATIf@AZIVOFQ?IGGo@SCCGSAw@B]f@wAHo@Bo@Jg@Hy@Dy@J{@AKKi@?e@D[Pc@Di@Gg@GUIMKKe@OUGo@C{AW[K[M[[w@cAmAwBGGQGOBIHCLV~ALrALjCLx@LlAEv@Mn@yAlCIPKl@KbAU`AILSHcACWIQSKSKYKi@Am@Fy@F]?UDMDyAEs@Og@AULcAP{@Ty@\\oBDy@Ce@Q_AkAmCs@sAaBiCu@oA_@oAOu@C[GgACsA@i@EaA@mBAgEFwBRcB^eC`@oBRmAN_BJ_@Ji@l@cGHgADeAN{AHiANsATeCDuAFo@Ei@@a@EaAHwA?eAG_AQyAk@cC_@cAKi@@IJMDKIsA@MDQXs@J}@Em@IQEYSe@IYUyADi@AYD[BYAWEWGu@Dm@A{@MeAUu@CCMs@Au@@k@C]F[AKQm@Ei@E[Ao@C]?mBKqA?]Cy@]kCSk@U]O[U{@Fq@?a@OqAVw@DWCwABSImAYiB?MAWHi@?q@Ga@@YO}BAe@MqABiAGiAGy@Is@EaAOo@QmC"
-        }
-      },
-      {
-        "id": 21361068950,
-        "name": "Afternoon Run",
-        "type": "Run",
-        "distance": 5.17,
-        "moving_time": 2588,
-        "elapsed_time": 2771,
-        "elevation_gain": 230.0,
-        "average_pace": 8.35,
-        "start_date": "2026-12-16T00:17:44Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "_qpeFnkhjV`@\\?TEHa@XQHEPGDKN@b@Jb@@FIT@HJl@EB?BC`@IL@^EDBj@K\\?TJt@^`ANn@Lp@@\\X~@AHFTDv@NlAIDCHNb@?TJXBn@ENB`@MR@RFTEHSJCDCN?RCFEj@Wb@Bb@AZADDX?NLz@Zh@F\\ADRZPN@FHX?FERBPLXZtAd@zAPhA?DFr@Kd@DPGJLd@ATGBAF?R\\r@J\\BREL?JKXB\\IJ?HBX?TF^?DEF?DJf@LX@XCNMLA\\NfAf@nAD\\M^MTSJCdADVP\\Jb@Rb@Pl@AJIV?`@DTIp@ADe@JCF@JFR@PF^G`@n@|AH^HRD^L\\F^HLNl@Jz@Bh@DR?LEJBPCRFlA?DMRE@IEEIHQ?KEYMc@UJI?MIMWQUIEOU@ICMYYG]GGIAIGc@IWDMAc@_@c@IQ`@Dh@[LMHIJUHOEWDGBOPCTB\\EJAX_@j@Uv@WVCJAJJh@?PHR@^FXLPXPPRBFCLF^Tb@BJALNf@Fj@IVC\\@XRrABj@Jj@?RFRHVh@t@PLf@Tb@b@R^J^PXDR\\d@DR?hAIR]dB_BfKKnAAp@Jf@JjAFRPXTF^Dd@ZFFVh@Tr@d@z@X\\Xj@h@z@fApAl@`ARV`At@jA\\^RPTF@FGBSBa@L}@RaA^wAHQL_@h@y@LY`B}DTUn@Y~@K`@@h@MV?HBTEN?PCLOLi@@q@NsAEq@YqAQoBQe@WqAS_BMg@Ga@EgA@]HQCs@AUOg@E_@GIUq@e@s@[w@aBaC[]Q_@_@wAO}BHk@?QK_@Ga@e@sA]m@Mg@DSR]BUKs@Eo@?WHs@Cs@Ky@Ak@Ue@EUSKGIKe@Wq@_@MSYu@DOAGYA_@Ks@C_@@OA]_@{B?u@EoAUaBCkAIm@Ao@SwBEUIsBW_BGiAOuAGiBKaAAk@IsA?e@Ks@?MFg@KwAIo@KoBAa@KqAAu@IqAKoAGiAKw@AmAI}AOuACgAIe@EMGe@BKQiCAiAQmAEk@WgFGe@GuAI}@CmA"
         }
       }
     ],
@@ -7951,6 +7961,21 @@
     ],
     "recent_hikes": [
       {
+        "id": 21490273723,
+        "name": "Morning Hike",
+        "type": "Hike",
+        "distance": 4.28,
+        "moving_time": 5845,
+        "elapsed_time": 7668,
+        "elevation_gain": 1007.0,
+        "average_pace": 22.75,
+        "start_date": "2026-12-27T17:56:53Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "{sviFhfrnVJe@Pe@`@{@^iA^_AXc@@OE]C[BW?g@P{@@YG[M}@y@aAKUMk@E_@Au@]{BAi@Sa@QgAMY?}@C_@Bi@O]Ge@@IDGNLH@NURNF?Ac@IU?C@?J?AB@@E?BAB?RJ^BHBZCPEPMH?HJr@FVNPFPEHM@@JKPETO`@g@VULO\\m@DSEMVYNULGHMH_@B]]gAMk@[_Aa@_@MWSUUJQLGEV{CCYW[MA?@BASNOD]KI?_@O[[MQo@_Be@u@IUIM[w@g@aAc@oAUe@m@eCOwAAs@Ie@Ma@Mo@Eu@@]KK[GS]KEUCKGGQ@MLQPABDD?A@BFEBs@GICIMQ_@Gc@?i@Ei@CCE@YRCAKa@Gg@GOEGc@[OOUQSq@SK_@CODi@AK@ORG^CHEBO@SKk@_@cAUGGG?U]IEg@OUMYBeAnBOPWNSB?BEAABCA@UOZc@h@GLGf@?RDj@@v@Gd@WtAQb@U`@s@p@q@Z[D]@o@Ca@Ec@GG?MLQZc@`@SVeAl@_@LMHYJk@FcAG]@iAVMDQNSC[FWLOX]`@a@REDAJMH}AZ}@Ec@Ig@CQHUPk@`Ao@rBOXCPWp@CN@r@Jf@l@rB\\dB^bAPz@Bf@Gv@@r@H^J`BV~A@l@Fx@d@bBP\\Tv@HdALv@@d@AFB\\F`@ZhAN|@?\\NxALl@LVbBlB|@jBPl@VzAV^HZr@~@l@dAZb@HB`@b@|@jCHNPN?TGXA?DCJ_@FCJBPH|@V\\Rb@Nd@Rb@JLAx@PRJNR\\~@PVRHj@d@b@RRR^TfA`@TTh@v@ZRj@Nd@HALGFB?EQWsACQ@_BDMBk@Jg@HS\\c@^u@Dk@GuADUJ?JEX]NGPOD@NJNHJADG@WDELCJ@Nd@Pz@?RDFHt@H`AJLL@HAr@k@PU?KTu@Fk@Pm@HKBc@?YNU`@SvBoA\\Oj@_@tAs@pCmBb@m@VKNTF^A\\C@DHBTOTI^E@y@rBWd@Wl@IVALGN?BH@FA"
+        }
+      },
+      {
         "id": 21468160725,
         "name": "Afternoon Hike",
         "type": "Hike",
@@ -8054,45 +8079,30 @@
         "map": {
           "summary_polyline": "ese|Fhq{pN?FAAMNIBEIEw@?a@B@DI?D}@a@IIMFS@?HQXOb@@d@CFBFD@?EXTPBBBAELKJSFEHCLDNCJFJXDFA?EGr@TDRHFRDNI\\g@Na@@SNOREB@AH@DJM?BLBJMB?ALE?@A@@EC?EXWJYZ[HQXOVYTKJ?HJZBDCLLLHT@HGRGR@Em@M{@DOPKf@ARK?CGKKEO?a@KG?Yh@OCQIK?IGGYQMG?EEYDSPARK`@?B?CSFOLKXCXa@R@LEHMEGIO?OOE@SPKRDBDMBA@@?EUJMv@ILUVSv@"
         }
-      },
-      {
-        "id": 16517685361,
-        "name": "SOCI Team Hike \ud83d\udc1f",
-        "type": "Hike",
-        "distance": 2.28,
-        "moving_time": 2928,
-        "elapsed_time": 3126,
-        "elevation_gain": 240.0,
-        "average_pace": 21.39,
-        "start_date": "2025-11-20T18:12:56Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "smgdFl_wjV@NCZBLJNHXDr@?hBFNRJb@@TNRVRNVLb@BTOTUJ_@B[Na@JEx@Kt@HTGHUDs@Rg@D[PMf@n@p@Xb@BLJLVD~@Zd@NXDZAXIZ?h@L\\X^RL\\CXKn@_@nAa@HKNXVVJRIGg@o@CKAc@Mo@AUB]N]PO`@OtA}@L?^Dn@Jv@Ct@MHDRZHATSZOZGv@_@^Wn@]HQOg@DWt@i@Zk@ZYJa@JUTGLQDB?IHYO}@BOBa@HO@MCK?UBQLILSHk@E]@E[m@OGGF@BC?OKi@AwAYw@Ma@?M@q@^IRAf@DVFRTPl@TLHJJFZDb@ARQx@O\\CBWf@c@ZMPQJSVUL_@\\y@h@o@j@KTMv@OP?DD@EC_@IKGW@CF@FCGCLOZ?^BJABGJG?]NWTq@\\Sd@G\\@XPz@ATGLqA^cAf@a@@[IKMQc@CW?]FY@]GYk@y@MgAGMGKgAWWQ_@e@E?EFMj@KZI|@KPO@u@Em@B]FGRSdAIRWRQFU?SGSMUSSYIEy@KIMKwDWm@?k@C[ECGFI`ABr@AtBCJID"
-        }
       }
     ],
     "stats": {
       "running": {
         "ytd": {
-          "count": 211,
-          "distance": 1199.14,
-          "moving_time": 718019,
-          "elapsed_time": 810447,
-          "elevation_gain": 114235.0
+          "count": 212,
+          "distance": 1203.91,
+          "moving_time": 720468,
+          "elapsed_time": 813053,
+          "elevation_gain": 114451.0
         },
         "all_time": {
-          "count": 1345,
-          "distance": 7072.67,
-          "moving_time": 3903887,
-          "elapsed_time": 4407217,
-          "elevation_gain": 548885.0
+          "count": 1346,
+          "distance": 7077.43,
+          "moving_time": 3906336,
+          "elapsed_time": 4409823,
+          "elevation_gain": 549101.0
         },
         "recent": {
           "count": 20,
-          "distance": 105.09,
-          "moving_time": 56854,
-          "elapsed_time": 62875,
-          "elevation_gain": 8130.0
+          "distance": 105.37,
+          "moving_time": 56863,
+          "elapsed_time": 63026,
+          "elevation_gain": 8202.0
         }
       },
       "biking": {
