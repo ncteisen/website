@@ -1,8 +1,18 @@
 {
-  "last_updated": "2026-12-31T17:37:14.840979+00:00",
+  "last_updated": "2027-01-01T17:50:25.774922+00:00",
   "letterboxd": {
     "username": "ncteisen",
     "all_reviews": [
+      {
+        "title": "The Debut",
+        "year": 2026,
+        "rating": 4.0,
+        "watched_date": "2026-12-31",
+        "is_rewatch": false,
+        "review": "<p>Theater kids really are that weird you can trust me on the matter</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-600-0-900-crop.jpg?v=76be53a57f",
+        "link": "https://letterboxd.com/ncteisen/film/the-debut-2026/"
+      },
       {
         "title": "Werwulf",
         "year": 2026,
@@ -4306,6 +4316,16 @@
     ],
     "recent_reviews": [
       {
+        "title": "The Debut",
+        "year": 2026,
+        "rating": 4.0,
+        "watched_date": "2026-12-31",
+        "is_rewatch": false,
+        "review": "<p>Theater kids really are that weird you can trust me on the matter</p>",
+        "image_url": "https://a.ltrbxd.com/resized/film-poster/1/2/7/5/4/9/7/1275497-the-debut-2026-0-600-0-900-crop.jpg?v=76be53a57f",
+        "link": "https://letterboxd.com/ncteisen/film/the-debut-2026/"
+      },
+      {
         "title": "Werwulf",
         "year": 2026,
         "rating": 3.0,
@@ -4374,21 +4394,11 @@
         "review": "<p>May <i><b>your</b></i> knife chip and shatter \ud83d\ude0f</p>",
         "image_url": "https://a.ltrbxd.com/resized/film-poster/6/1/7/4/4/3/617443-dune-part-two-0-600-0-900-crop.jpg?v=cc533700f8",
         "link": "https://letterboxd.com/ncteisen/film/dune-part-two/1/"
-      },
-      {
-        "title": "Sense and Sensibility",
-        "year": 1995,
-        "rating": 3.5,
-        "watched_date": "2026-12-19",
-        "is_rewatch": false,
-        "review": "<p>A double win for the cucks</p>",
-        "image_url": "https://a.ltrbxd.com/resized/film-poster/4/9/2/3/2/49232-sense-and-sensibility-0-600-0-900-crop.jpg?v=15cebc0b43",
-        "link": "https://letterboxd.com/ncteisen/film/sense-and-sensibility/"
       }
     ],
     "stats": {
-      "total_films": 430,
-      "films_this_year": 94
+      "total_films": 431,
+      "films_this_year": 0
     }
   },
   "goodreads": {
@@ -6129,11 +6139,26 @@
       "total_ratings": 295,
       "average_rating": 4.15,
       "total_reviews": 137,
-      "books_this_year": 18
+      "books_this_year": 0
     }
   },
   "strava": {
     "all_activities": [
+      {
+        "id": 21538215373,
+        "name": "Morning Run",
+        "type": "Run",
+        "distance": 7.0,
+        "moving_time": 3833,
+        "elapsed_time": 4028,
+        "elevation_gain": 256.0,
+        "average_pace": 9.12,
+        "start_date": "2026-12-31T18:04:23Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "iqpeF|khjVJ|ABH@VBN@`@Kt@@JJZD^FzAHj@@THRB|@H\\@\\J^?d@BRB|@DTEFQNCLAVFf@MfA@HHNHd@DFDzACj@@fACh@Ov@AP?XFV@n@Ib@?RLt@`@v@LPXbAN`CXxCEhDTf@@d@L`@@ZC^Hr@A\\D`@B\\ZzBCfA@t@Hz@Nz@CZOlA?LPdAd@tANx@@RIdAERQ\\G`@F~AH^ARMZf@bBb@xBRbBBJNVB^GbBM`AMtBIrBKt@q@dIG|@YlCQvBQlB}BvMYnBIbACpALtD?jAFh@FvCNvAXtAJVd@`AvApBrA~Bb@~@^~@VbADZBf@Eb@Kl@Iv@s@`DGt@@LPr@@^?~AIjAIj@?x@VrBV|@@T?TK^R\\N`@FHHDPBLFb@h@NBr@?fAWR@XHN?`A[ZEl@?TFXJf@Bn@Ef@If@UHM?GKSIC_@?IGIk@?_AEIUKEG@KN_@Lo@Rm@Jc@?s@Bi@Em@?g@@_@C]EO]a@UIO[YM_ACQBQHSAe@BUNWl@K^A`@Kb@@fBEVQ|BBn@Hl@R`AT`@LHn@LV@`@Kr@WT[HUVe@HATPJAHO^iAN{@D_@DgBNuAKyA?MLk@Jy@Ga@B]K[IMQIa@?YGU?UEgASc@S[Qu@w@Y_@cAmBKMUGMBKNCJJz@C\\Dr@Jz@FNDjAVdC?`@OzAK^MT_@j@[ZIPO`AQ~AEVINQJU@]Ci@OSMSYEUISCU@w@Jw@Dm@Aa@FmAAa@Y}@@MN]XuATo@Nu@L{A?w@Ec@_@yA[y@o@mAU[k@iAeAaBg@i@g@eBS}AAYBi@E}@G}CCc@BsBIsAD{@Fo@HmBn@uDDg@ViAPuAF[Na@Lu@d@iFpAeP\\_HCeAC[Bw@Ai@Eo@OoAq@uC[u@Kg@CYLIFMKgA@QJc@Vg@Hw@?a@EYKO]cAS_AGi@LkA@g@MwAAcA@k@ASOq@QoAEk@CiDOi@[kBDgBAo@KeA?{@Cg@Mm@A_@Ii@[{@a@q@Wm@AKBaADk@Gc@?]RoAB[?y@GcAAk@a@gCFm@?mA[}EGeB@IKsA?_@CWG_CFc@Au@K}@Aq@"
+        }
+      },
       {
         "id": 21516205193,
         "name": "Wet",
@@ -7618,21 +7643,6 @@
         "map": {
           "summary_polyline": "qrmlFraf{UJ@FANMHA^MPIZEN?HJLD\\EH@BDQF@LFNH?JCAARCVDRAVH\\GVDNJXKR@RCH?LET?h@TV?b@DBFt@`@V?NFPCtAeA^OPYFSn@i@PIVWXF\\_@TINC^e@LCv@EHEnABXDXGdAEHCd@gBT]XQbACL@V?RGZ_@`@[TIZCXODEH[Ce@@]BEAs@@k@Ju@@k@Li@Zi@x@UX[XMVCZMLMTc@RULKZ@`@Ph@Jx@Db@PVFXIZOrAWVKx@CNBPGP?VOFAn@o@XSn@u@HWd@c@TKVg@ADINHKB@?DCDGKGLANa@VWf@AJ[^a@P_@d@IX[XQJ]BKF}@IQBg@NSBIDICWBk@Zg@D[KKK[AEBw@KSKUSICQLSn@MFINSFq@FKD_@TQNE@QRM@a@hAMv@Ab@IdABVEXBH@`@CRGX]l@S?E@AAA@A?AIJmAAm@IUBu@Eg@?_@DQEU?QBa@BQCWDcAAg@@i@EY@[AIIM?IGUDy@Ei@BKM_@Ee@@UIQ?QOk@MsACe@O[K_@AOGOQKQQ[i@?aAG]?c@Gk@?OBCOQQIe@?MFUDFW?Fq@f@g@Lq@^YFa@NMPQBw@f@]b@IDOVq@d@o@p@UPW^E@QZWPk@r@WTU\\iA~@wDjAg@DoAb@i@FKDW@k@NSHGL_@`@WH[BSHMACBGRBpATtA?PK?ICCR]Ze@HKTGb@HHANSr@KJANWf@Cb@DLv@vAl@zBNpBAZILBP@\\Sl@@TB?Fr@APKJg@HGAOMi@MC@ABDR"
         }
-      },
-      {
-        "id": 19643518813,
-        "name": "What the Hecker",
-        "type": "Hike",
-        "distance": 3.21,
-        "moving_time": 3898,
-        "elapsed_time": 4715,
-        "elevation_gain": 397.0,
-        "average_pace": 20.23,
-        "start_date": "2026-08-07T15:50:50Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "ktmlFbbf{U]SK@_@EIOc@uCCg@GWo@_BY}@i@m@U]cAoAMIk@w@w@oA}@kAAQ{@{@aAq@sAq@sAe@]IKI@KRq@HOl@o@HEf@e@Va@H[D{@DGCGCyAGi@GKFg@Be@A_@B[Li@?Ob@m@RORITQBGzA_Ab@IFEb@@RCBB\\AHBXAn@IdAm@T_@j@_@H?LERD^BVANDN?JDZBb@LlAOH@JCT@^EFDBWFWBGHIBMCKFc@BARc@RILCRDX?XXLBJHV@?DVJj@IRKFSFk@Ha@Ro@Hq@NQ?GDEPe@TKJKXo@HIDOVSFAd@UJ?LJPD@DFCHF`@@JCJBLCV_@HCFIXk@DATYC?d@w@VMNW@G\\]A@CIHGPYFSEKEAEa@IKBGGM@a@I]FWAGCAGMB@ABAWB]JM?QFEF?DED_@DMf@a@ASFEJ]?QE[BQCIHs@CQDKDi@AADO@]AILGEGDSAc@DW@WEM?QDI?GFMACBECEBB?ELI^MJQ@MDI?IDKCGFOLEDFT@d@TBCBBJALNDRHTDBB^DFF@VEXLLIL?^YTCN@h@]HAVBJHHBJBPENUBKZIFO`@Yb@SHAFBJJTf@Nz@Ab@Kb@QJQVAFMLSl@?NIVCZFv@?b@Mj@?HFXKn@?\\CNM\\ELCz@]nBGv@ERKNGZO\\@ROv@C`@Kf@@JEJA\\BTGX?RGfACLMXMlAAl@OtACt@Qh@UXaBhA?REPBN^XThA@\\Af@Fb@Qj@BLAPf@ZT\\HFPXL^Hv@?LFb@A\\Fd@BBDXN\\@XBJHFFTAh@FfA?b@L~@APFX?TANBz@CLCv@@RANBHAd@CRAf@Dt@CF?VDZHRHb@?FEPMNAHSAYJE?c@^UZWL}@Gm@Fa@Z?@EDEJILEb@MTSNaATSBo@@UAwAAcc@rE"
-        }
       }
     ],
     "longest_run": {
@@ -7726,6 +7736,21 @@
       }
     },
     "recent_runs": [
+      {
+        "id": 21538215373,
+        "name": "Morning Run",
+        "type": "Run",
+        "distance": 7.0,
+        "moving_time": 3833,
+        "elapsed_time": 4028,
+        "elevation_gain": 256.0,
+        "average_pace": 9.12,
+        "start_date": "2026-12-31T18:04:23Z",
+        "commute": false,
+        "map": {
+          "summary_polyline": "iqpeF|khjVJ|ABH@VBN@`@Kt@@JJZD^FzAHj@@THRB|@H\\@\\J^?d@BRB|@DTEFQNCLAVFf@MfA@HHNHd@DFDzACj@@fACh@Ov@AP?XFV@n@Ib@?RLt@`@v@LPXbAN`CXxCEhDTf@@d@L`@@ZC^Hr@A\\D`@B\\ZzBCfA@t@Hz@Nz@CZOlA?LPdAd@tANx@@RIdAERQ\\G`@F~AH^ARMZf@bBb@xBRbBBJNVB^GbBM`AMtBIrBKt@q@dIG|@YlCQvBQlB}BvMYnBIbACpALtD?jAFh@FvCNvAXtAJVd@`AvApBrA~Bb@~@^~@VbADZBf@Eb@Kl@Iv@s@`DGt@@LPr@@^?~AIjAIj@?x@VrBV|@@T?TK^R\\N`@FHHDPBLFb@h@NBr@?fAWR@XHN?`A[ZEl@?TFXJf@Bn@Ef@If@UHM?GKSIC_@?IGIk@?_AEIUKEG@KN_@Lo@Rm@Jc@?s@Bi@Em@?g@@_@C]EO]a@UIO[YM_ACQBQHSAe@BUNWl@K^A`@Kb@@fBEVQ|BBn@Hl@R`AT`@LHn@LV@`@Kr@WT[HUVe@HATPJAHO^iAN{@D_@DgBNuAKyA?MLk@Jy@Ga@B]K[IMQIa@?YGU?UEgASc@S[Qu@w@Y_@cAmBKMUGMBKNCJJz@C\\Dr@Jz@FNDjAVdC?`@OzAK^MT_@j@[ZIPO`AQ~AEVINQJU@]Ci@OSMSYEUISCU@w@Jw@Dm@Aa@FmAAa@Y}@@MN]XuATo@Nu@L{A?w@Ec@_@yA[y@o@mAU[k@iAeAaBg@i@g@eBS}AAYBi@E}@G}CCc@BsBIsAD{@Fo@HmBn@uDDg@ViAPuAF[Na@Lu@d@iFpAeP\\_HCeAC[Bw@Ai@Eo@OoAq@uC[u@Kg@CYLIFMKgA@QJc@Vg@Hw@?a@EYKO]cAS_AGi@LkA@g@MwAAcA@k@ASOq@QoAEk@CiDOi@[kBDgBAo@KeA?{@Cg@Mm@A_@Ii@[{@a@q@Wm@AKBaADk@Gc@?]RoAB[?y@GcAAk@a@gCFm@?mA[}EGeB@IKsA?_@CWG_CFc@Au@K}@Aq@"
+        }
+      },
       {
         "id": 21516205193,
         "name": "Wet",
@@ -7829,21 +7854,6 @@
         "commute": false,
         "map": {
           "summary_polyline": "wqpeF`lhjVCLAj@Fn@DlAFf@Ld@E`AFVDl@DRNX@PArABx@FhA@j@LrA@pACRAVZjCBtADVCz@C\\GL?^KJALHr@Af@Et@@^Tn@`@v@\\fAPnCDX?RPpABjDPvAPj@Cb@@b@E|@Fr@HXFZJZFtAEnAZbC?TMLGXEh@?Lf@vBVn@XdA?NMn@_@|@ER?f@ZxBIRCRFXR\\V~AJb@LdAFp@JZ@LGtAI`@EHIDSDO@WASIa@WWa@UUU_@OMEUOMKSa@a@YIWBODoA|@e@h@Uj@UzAAd@?d@Hz@J`AJd@Bh@DJPvAp@fECVBz@Dd@PdALVX\\dAr@TVTb@Vn@`@t@DRA\\W~A}AdIU|AQ~B?d@BDB@HKB_BFs@PoAn@oD^cBf@}CFIHG`@G^APCVDRAd@HN?HGDK@[T{@Dm@DEb@OFOFmAAqADa@NUNGXCl@BXG^[NQNa@R]BMRc@Fc@Io@Wm@[_@MUEy@_@sAASLoARm@Jm@d@eAv@gAJSBc@Ai@M}@?a@CQi@}@SECECIIKIi@O]SOOOKGMCo@HEGGk@KyAGsBIc@Eq@Eq@?g@OoAAi@CMGMAUEU@a@OyAGkCOaBGqAESAy@Ik@QuCYkCC_AK_B?}@Eu@Km@Au@SwBMyBGeBOiBAk@Ii@KmBG]Aa@IaACcASyBK{BI{@?UUsBAq@Gc@Ei@WoFW}B"
-        }
-      },
-      {
-        "id": 21379000312,
-        "name": "Morning Run",
-        "type": "Run",
-        "distance": 6.31,
-        "moving_time": 3590,
-        "elapsed_time": 4631,
-        "elevation_gain": 814.0,
-        "average_pace": 9.49,
-        "start_date": "2026-12-17T14:51:35Z",
-        "commute": false,
-        "map": {
-          "summary_polyline": "clpeFrfhjVBD@RJrDRtDDb@Bn@Hr@Ar@TvBDhANtA@v@HjAJ|@DbBHPD`@J|CL\\BLBfBZbEB`AJ~@NvCHlAPxAPdDFz@?j@Z|E?ZP`B@^LrALdBDZDp@Cd@VzA@r@Dj@DxALhALd@F`@@b@r@MV?vAQr@E~@U`@J^?TQHBRXF@`De@ZKP@VKlA?f@[fAUjAOPBTCPC\\CVGt@K\\Ar@MzAQdAWb@?TK|@Iv@Uv@Ip@DrASZ@h@EADDJ?VF`@@p@PfA@TNh@Bf@l@~ARV\\RDTRNLRd@~@B@O_@Kw@QYAM@K[e@AYBEFBDTFJZZF\\RXVHVTd@TBPALSb@G\\Tr@?RL\\KZ@pAAh@GF~GdN@XNX?RBJ^jAVRP@h@]HKLGlAoALCX@LCr@YLK|@QZSLSGMeAWWUSIWWMIOSUQa@m@Ek@BGJJBTDHPFVBBCQQUi@?gACWBq@N{@FwAI]QUI_@Ei@Ai@E[KSAQE[CmAIYQMIQHc@NUXKl@MTKVUBMIUCQa@}@HIPBBOPKBUHCFBR`@PFHAXBFJBVXVJ?BGHGDJJH@[FCh@jAHDBH^XHA`@Qz@INBh@IHKBI@e@COEo@EWGEK]KO][Ww@i@q@Ci@[qAQWa@w@Qm@c@YIUMSM[Ec@?SDK^[LUFaARm@Ei@`@ILQAIEGYUGUBMD@@IHEV?nAQv@Wl@[n@e@JIR[DWI[u@_BSQa@ISz@M|@Or@AVHLJ@`Ag@t@SPFBJAJOVs@^iC|@sATK?UOKW@a@Ri@|@yAFa@@_@U_BO{AEWK]IMQIQBGFGPAPZbB@RCTKVq@x@S^YP_@Fu@T_@VUXo@pAg@d@OF}@r@cA`@_AP]B_@ASGMu@C_@SaA_@}@WW_@U_@Mc@Ik@Ui@IaBy@M]IGQC}@VKDc@ZEJmAXy@J[?OFyACSO]Ce@MwAkA_@KWQIQe@a@a@O_@?uAPUAeDn@eAH_@LwBFaAPm@BUJ]B]JQ?QD_AD}@POA[@{A^g@@YCgDd@CCGS[gD?a@ESD_@WaBB_AKYKuAAk@GUCo@W{BAc@EU@GO]KoA?SE}@Gu@Bo@Gc@EcBi@kHIWEe@?]Ic@?_@ESGaBEg@@i@K{@AaAOiBMaA"
         }
       }
     ],
@@ -8094,34 +8104,34 @@
     "stats": {
       "running": {
         "ytd": {
-          "count": 213,
-          "distance": 1208.91,
-          "moving_time": 722890,
-          "elapsed_time": 815699,
-          "elevation_gain": 114933.0
+          "count": 0,
+          "distance": 0,
+          "moving_time": 0,
+          "elapsed_time": 0,
+          "elevation_gain": 0
         },
         "all_time": {
-          "count": 1347,
-          "distance": 7082.44,
-          "moving_time": 3908758,
-          "elapsed_time": 4412469,
-          "elevation_gain": 549583.0
+          "count": 1348,
+          "distance": 7089.44,
+          "moving_time": 3912591,
+          "elapsed_time": 4416497,
+          "elevation_gain": 549839.0
         },
         "recent": {
           "count": 19,
-          "distance": 102.22,
-          "moving_time": 55047,
-          "elapsed_time": 60753,
-          "elevation_gain": 8294.0
+          "distance": 104.15,
+          "moving_time": 56181,
+          "elapsed_time": 61980,
+          "elevation_gain": 8320.0
         }
       },
       "biking": {
         "ytd": {
-          "count": 32,
-          "distance": 752.54,
-          "moving_time": 237478,
-          "elapsed_time": 282578,
-          "elevation_gain": 70033.0
+          "count": 0,
+          "distance": 0,
+          "moving_time": 0,
+          "elapsed_time": 0,
+          "elevation_gain": 0
         },
         "all_time": {
           "count": 655,
@@ -8140,11 +8150,11 @@
       },
       "swimming": {
         "ytd": {
-          "count": 1,
-          "distance": 0.23,
-          "moving_time": 1032,
-          "elapsed_time": 1032,
-          "elevation_gain": 30.0
+          "count": 0,
+          "distance": 0,
+          "moving_time": 0,
+          "elapsed_time": 0,
+          "elevation_gain": 0
         },
         "all_time": {
           "count": 72,

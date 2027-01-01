@@ -1,5 +1,23 @@
 [
   {
+    "id": 21538215373,
+    "name": "Morning Run",
+    "type": "Run",
+    "sport_type": "Run",
+    "start_date": "2026-12-31T18:04:23Z",
+    "commute": false,
+    "private": false,
+    "visibility": "followers_only",
+    "map": {
+      "summary_polyline": "iqpeF|khjVJ|ABH@VBN@`@Kt@@JJZD^FzAHj@@THRB|@H\\@\\J^?d@BRB|@DTEFQNCLAVFf@MfA@HHNHd@DFDzACj@@fACh@Ov@AP?XFV@n@Ib@?RLt@`@v@LPXbAN`CXxCEhDTf@@d@L`@@ZC^Hr@A\\D`@B\\ZzBCfA@t@Hz@Nz@CZOlA?LPdAd@tANx@@RIdAERQ\\G`@F~AH^ARMZf@bBb@xBRbBBJNVB^GbBM`AMtBIrBKt@q@dIG|@YlCQvBQlB}BvMYnBIbACpALtD?jAFh@FvCNvAXtAJVd@`AvApBrA~Bb@~@^~@VbADZBf@Eb@Kl@Iv@s@`DGt@@LPr@@^?~AIjAIj@?x@VrBV|@@T?TK^R\\N`@FHHDPBLFb@h@NBr@?fAWR@XHN?`A[ZEl@?TFXJf@Bn@Ef@If@UHM?GKSIC_@?IGIk@?_AEIUKEG@KN_@Lo@Rm@Jc@?s@Bi@Em@?g@@_@C]EO]a@UIO[YM_ACQBQHSAe@BUNWl@K^A`@Kb@@fBEVQ|BBn@Hl@R`AT`@LHn@LV@`@Kr@WT[HUVe@HATPJAHO^iAN{@D_@DgBNuAKyA?MLk@Jy@Ga@B]K[IMQIa@?YGU?UEgASc@S[Qu@w@Y_@cAmBKMUGMBKNCJJz@C\\Dr@Jz@FNDjAVdC?`@OzAK^MT_@j@[ZIPO`AQ~AEVINQJU@]Ci@OSMSYEUISCU@w@Jw@Dm@Aa@FmAAa@Y}@@MN]XuATo@Nu@L{A?w@Ec@_@yA[y@o@mAU[k@iAeAaBg@i@g@eBS}AAYBi@E}@G}CCc@BsBIsAD{@Fo@HmBn@uDDg@ViAPuAF[Na@Lu@d@iFpAeP\\_HCeAC[Bw@Ai@Eo@OoAq@uC[u@Kg@CYLIFMKgA@QJc@Vg@Hw@?a@EYKO]cAS_AGi@LkA@g@MwAAcA@k@ASOq@QoAEk@CiDOi@[kBDgBAo@KeA?{@Cg@Mm@A_@Ii@[{@a@q@Wm@AKBaADk@Gc@?]RoAB[?y@GcAAk@a@gCFm@?mA[}EGeB@IKsA?_@CWG_CFc@Au@K}@Aq@"
+    },
+    "distance": 11272.5,
+    "moving_time": 3833,
+    "elapsed_time": 4028,
+    "total_elevation_gain": 78.0,
+    "average_speed": 2.941
+  },
+  {
     "id": 21525393147,
     "name": "First Barry\u2019s",
     "type": "Workout",
